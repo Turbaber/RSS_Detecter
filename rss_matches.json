@@ -1,5 +1,505 @@
 [
   {
+    "score": 4.0,
+    "title": "Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726005936?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:42.987565+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "density",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Dingjin Chu, Haoxuan Yang, Jennifer Costanza, Jia Yang, Bryan Murray, Jennie Mosely, Lu Zhai</p>"
+  },
+  {
+    "score": 12.0,
+    "title": "Climate-resilient cities in Sub-Saharan Africa: synergistic UHI mitigation through cool pavements, green roofs, and biodiversity",
+    "link": "https://www.nature.com/articles/s42949-026-00498-8",
+    "published": "2026-12-07",
+    "collected_at": "2026-12-08T13:16:42.561140+00:00",
+    "feed_title": "npj Urban Sustainability",
+    "rss_url": "https://www.nature.com/npjurbansustain.rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "green",
+        "score": 3.0
+      },
+      {
+        "keyword": "uhi",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>npj Urban Sustainability, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s42949-026-00498-8\">doi:10.1038/s42949-026-00498-8</a></p>Climate-resilient cities in Sub-Saharan Africa: synergistic UHI mitigation through cool pavements, green roofs, and biodiversity"
+  },
+  {
+    "score": 5.0,
+    "title": "Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
+    "link": "https://www.nature.com/articles/s41467-026-80636-z",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:41.739437+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80636-z\">doi:10.1038/s41467-026-80636-z</a></p>Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development"
+  },
+  {
+    "score": 6.0,
+    "title": "This climate scientist provided cool guidance amid record heat",
+    "link": "https://www.nature.com/articles/d41586-026-03731-7",
+    "published": "2026-12-07",
+    "collected_at": "2026-12-08T13:16:39.943984+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03731-7\">doi:10.1038/d41586-026-03731-7</a></p>Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026."
+  },
+  {
+    "score": 3.0,
+    "title": "Daily briefing: How to create an unpoppable bubble",
+    "link": "https://www.nature.com/articles/d41586-026-04011-0",
+    "published": "2026-12-07",
+    "collected_at": "2026-12-08T13:16:39.943672+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04011-0\">doi:10.1038/d41586-026-04011-0</a></p>A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture."
+  },
+  {
+    "score": 3.0,
+    "title": "Beyond big pharma: these innovative routes can transform drug development",
+    "link": "https://www.nature.com/articles/d41586-026-03960-w",
+    "published": "2026-12-07",
+    "collected_at": "2026-12-08T13:16:39.943540+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03960-w\">doi:10.1038/d41586-026-03960-w</a></p>Alternative models provide more reliable ways to develop medicines so that they are available around the world."
+  },
+  {
+    "score": 3.0,
+    "title": "Accelerating extinction risk for reef-building corals",
+    "link": "https://www.nature.com/articles/d41586-026-03618-7",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:39.943369+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03618-7\">doi:10.1038/d41586-026-03618-7</a></p>One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels."
+  },
+  {
+    "score": 10.0,
+    "title": "Raccoon space use varies across administrative recovery zones and behavioural profiles in a post-disaster reconstruction landscape",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002744?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:39.857650+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Landscape and Urban Planning, Volume 280</p><p>Author(s): Daisuke Nakamura, Akira Watanabe, Masataka Yoshida, Masayuki Kowata, Chinatsu Kozakai, Norihiro Hoshi, Masahiko Takeuchi</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "How landscape design connects aesthetic experience to environmental intention: place attachment and situational social cohesion as sequential mediators at Tehran’s Tabiat Bridge",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002562?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:39.857604+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Landscape and Urban Planning, Volume 280</p><p>Author(s): Gamze Doğdu Yücetürk, Behnam Ghasemzadeh, Rituraj Neog, Samad Rasoulzadeh Aghdam, Masoumeh Yavari kolour, Payam Rahnamayiezekavat</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Self-supervised urban parcel representation considering multi-semantic feature fusion of POIs",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2772035?af=R",
+    "published": "2026-12-07T11:21:45Z",
+    "collected_at": "2026-12-08T13:16:39.692085+00:00",
+    "feed_title": "tandf: International Journal of Geographical Information Science: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgis20",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": ". <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Modeling nonlinear spatial regimes: a systematic benchmark of classical and XAI-driven approaches",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2769469?af=R",
+    "published": "2026-12-03T02:09:18Z",
+    "collected_at": "2026-12-08T13:16:39.692055+00:00",
+    "feed_title": "tandf: International Journal of Geographical Information Science: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgis20",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": ". <br />"
+  },
+  {
+    "score": 8.0,
+    "title": "A graph attention reinforcement learning method for urban land use optimization",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2765811?af=R",
+    "published": "2026-12-03T01:59:30Z",
+    "collected_at": "2026-12-08T13:16:39.692025+00:00",
+    "feed_title": "tandf: International Journal of Geographical Information Science: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgis20",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": ". <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "From Villages to Regions: Identifying Latent Specialized Villages and Collaborative Development Zones in China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003425?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:39.503041+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Habitat International, Volume 180</p><p>Author(s): Yue Chen, Jiajun Qiao, Zhonglei Yu, Qiankun Zhu, Fangxin Chen</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Divergent Regional Trends in Rapid Temperature Drop Events and Related Compound Climate Hazards and Exposure in a Warming Climate",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009577?af=R",
+    "published": "Mon, 07 Dec 2026 22:49:31 -0800",
+    "collected_at": "2026-12-08T13:16:38.823959+00:00",
+    "feed_title": "Wiley: Earth's Future: Table of Contents",
+    "rss_url": "https://onlinelibrary.wiley.com/action/showFeed?jc=23284277&type=etoc&feed=rss&_gl=1*yomv0*_gcl_au*MTE2ODAzMzQ1NS4xNzMzMzA1NzkwLjU0NjQ1Njk3MS4xNzMzMzA2ODQyLjE3MzMzMDY4NDI",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      },
+      {
+        "keyword": "warming",
+        "score": 2.0
+      }
+    ],
+    "summary": "Earth's Future, Volume 14, Issue 12, December 2026."
+  },
+  {
+    "score": 6.0,
+    "title": "Climate expands cultivation frontiers and socioeconomic factors shape crop redistribution in Northeast China",
+    "link": "https://www.nature.com/articles/s43247-026-04270-9",
+    "published": "2026-12-07",
+    "collected_at": "2026-12-08T13:16:38.598268+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "socioeconomic",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04270-9\">doi:10.1038/s43247-026-04270-9</a></p>Climate expands cultivation frontiers and socioeconomic factors shape crop redistribution in Northeast China"
+  },
+  {
+    "score": 5.0,
+    "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+    "link": "https://www.nature.com/articles/s43247-026-04182-8",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598244+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04182-8\">doi:10.1038/s43247-026-04182-8</a></p>Greenhouse gases have overwhelmed the masking effect of aerosols, driving an increasing trend in moist heat waves since mid-20th century by humidifying the atmosphere, based on an intercomparison of model simulations with separated forcing agents."
+  },
+  {
+    "score": 4.0,
+    "title": "Patterns of detrital mineral behavior in the sedimentary cycle reveal tectonically driven sediment recycling",
+    "link": "https://www.nature.com/articles/s43247-026-04220-5",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598208+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "morphology",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04220-5\">doi:10.1038/s43247-026-04220-5</a></p>Systematic changes in mineral grain diversity and morphology support a predictive framework for mineral behaviour during sediment recycling, according to an analysis of sandstone samples of Cambrian to Jurassic age from Iran."
+  },
+  {
+    "score": 8.0,
+    "title": "Amplified decadal variability of the Indo-Pacific coupled water cycle linked to tropical SST reorganization",
+    "link": "https://www.nature.com/articles/s43247-026-04271-8",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598176+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04271-8\">doi:10.1038/s43247-026-04271-8</a></p>Sea surface temperature anomalies have produced an amplification of Indo-Pacific decadal variability since the 1990s, according to analyses of ocean and atmospheric observational datasets and Earth system model simulations."
+  },
+  {
+    "score": 4.0,
+    "title": "Thick crust is not required for adakite-like magmas and porphyry deposits",
+    "link": "https://www.nature.com/articles/s43247-026-04257-6",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598142+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "form",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04257-6\">doi:10.1038/s43247-026-04257-6</a></p>Adakite-like magmas and associated porphyry mineralization can form without unusually thick crust, with source fertility, oxidation state, and water content playing key roles, according to integrating phase equilibrium modeling with geochemical observations."
+  },
+  {
+    "score": 7.0,
+    "title": "Dry free‑tropospheric pyroconvection intensifies fire extremes and sustains them into the night",
+    "link": "https://www.nature.com/articles/s43247-026-04244-x",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598105+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "extremes",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04244-x\">doi:10.1038/s43247-026-04244-x</a></p>Free-troposphere coupling amplifies daytime extreme wildfires and sustains their spread into the night by deepening a fire-induced unstable boundary layer, suggests a study using a global dataset of 189 extreme events and 958 spread hours combining observations with fire–atmosphere modelling."
+  },
+  {
+    "score": 5.0,
+    "title": "Fuel station network contraction in the mid-transition alters internal combustion vehicle operability across Alberta",
+    "link": "https://www.nature.com/articles/s43247-026-04225-0",
+    "published": "2026-12-08",
+    "collected_at": "2026-12-08T13:16:38.598040+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04225-0\">doi:10.1038/s43247-026-04225-0</a></p>Refueling distances increase sharply only after 70-80% of petrol stations close, and an average minimum viable network requires just 6% of existing stations, based on station-closure modelling using fuel-station and trip data across Alberta cities."
+  },
+  {
+    "score": 13.0,
+    "title": "Investigating the urban space heat balance characteristics in three Asian Coastal Megacities—Tokyo, Shanghai, and Hong Kong—based on WRF-UCM-LCZ Framework",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326014824?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:38.341252+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 6 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Zheng Wang, Pengfei Zhu, Yifei Peng, Yasuyuki Ishida, Akashi Mochida</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Sensor-informed hybrid ventilation–filtration control for simultaneously low residential PM₂.₅ and CO₂: A six-city randomized crossover field experiment with machine-learning analysis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326014794?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-08T13:16:38.341191+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 7 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Wentao Liu</p>"
+  },
+  {
     "score": 11.0,
     "title": "Configuring urban water sustainability under the development–restoration paradox: Institutional pressure and resource orchestration in China’s Yellow River Basin",
     "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010620?dgcid=rss_sd_all",
