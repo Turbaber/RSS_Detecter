@@ -1,5 +1,1229 @@
 [
   {
+    "score": 15.0,
+    "title": "Budget-constrained urban cooling in arid cities: a morphology-informed spatial optimization framework for Riyadh",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004931?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523620+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Muhammad Usman, Muhammad Faizan</p>"
+  },
+  {
+    "score": 15.0,
+    "title": "Mitigating dynamic urban heat exposure through LCZ-based spatial configuration optimization: An integrated ILP-WRF-ML framework",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004955?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523599+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Jiacheng Huang, Hongyi Zhou, Wen Liu, Bichen Fang, Zhengdong Huang, Chengshuai Liu, Renzhong Guo</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "Bridging the GeoAI-Planning divide: Urban flood and heat risk assessment, climate adaptation, and governance integration",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004943?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523574+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Lewi Kari, Tan Yigitcanlar, Umberto Baresi, Fatih Dur</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Response patterns and driving mechanisms of urban flooding to post-peak attenuation in short-duration heavy rainfall",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004724?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523550+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Baojun Guan, Jingming Hou, Donglai Li, Jiahao Lv, Xinxin Pan, Guangzhao Chen, Chenchen Fan, Qingyuan Guo</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "The EU covenant of mayors for climate and energy: an effective governance process or an episodic policy framework? Evidence from Lombardy's municipalities (Italy)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004876?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523515+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Alessandra Colocci, Antonella Pietta, Francesca Silvia Rota, Veronica Castiglione, Sara Bersini</p>"
+  },
+  {
+    "score": 12.0,
+    "title": "Temperature trajectories and spatial signatures around sustained urban greening in Abu Dhabi",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004827?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523486+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Timothy Mulumba, Basam Dahy, Rita Leal Sousa</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "Retraction notice to “Systematic exploration of heat wave impact on mortality and urban heat island: A review from 2000 to 2022” [Urban Clim. 51C (2023) 101622]",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004141?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:15.523450+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "mortality",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Namita Yadav, Kushagra Rajendra, Amit Awasthi, Charan Singh, Bibhuti Bhushan</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "Governing the ungoverned: Institutional fragmentation and infrastructural risk in the smart city",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261509121?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-09T05:50:36Z",
+    "collected_at": "2026-12-10T16:54:15.170683+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />This study reconceptualizes cybersecurity in smart cities as a problem of urban governance rather than a technical deficit. We introduce cybersecurity debt to describe the cumulative institutional exposure that accrues when the pace of digital deployment ..."
+  },
+  {
+    "score": 9.0,
+    "title": "Staking claims on uneven ground, Indigenous rights to the city in Bogotá",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261505810?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-09T05:27:49Z",
+    "collected_at": "2026-12-10T16:54:15.170638+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />International frameworks endorse Indigenous sovereignty and autonomy, yet the application of these rights in cities remains contested. In Colombia, despite celebrated multicultural reforms, Indigenous populations in the city are often rendered invisible ..."
+  },
+  {
+    "score": 11.0,
+    "title": "Distribution-sensitive associations between three-dimensional building morphology and intra-urban CO<sub>2</sub> emissions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010723?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:14.659355+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "morphology",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 9 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Shiming Chen, Min Huang, Daohong Gong, Yuheng Fu, Li Zhang, Hui Lin</p>"
+  },
+  {
+    "score": 23.0,
+    "title": "A Multi-Model Geospatial Framework for Assessing Urban Vegetation, Surface Heat Dynamics, and Cooling Priorities in Sylhet City Corporation, Bangladesh",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010747?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:14.659326+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "vegetation",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 9 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Fokhoruzzaman Folik, Md. Mominul Islam, Md. Salman Syed Sani</p>"
+  },
+  {
+    "score": 17.0,
+    "title": "Urban heat island and heat stress responses to rooftop interventions across local climate zones in a dense subtropical megacity",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010784?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:14.659284+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Siyuan Ren, Zhiqiang Zhou, Yu Huang, Yukai Zou, Siwei Lou, Dawei Xia</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Electrically tunable interfacial thermal conduction via electronic structure engineering in Au/Bi1-xSbx topological insulators",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej2523?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.999032+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Spatial liquid-metal programming in single fibers for junction-free electronic textiles",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek3971?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.998944+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "A chemical landscape of fear shapes genotype-specific diel vertical migration in Daphnia",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9906?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.998749+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 5.0,
+    "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6518?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.998723+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Inducible activation of small GTPases reveals direct effector recruitment and signaling dynamics",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2625598123?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492825+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "growth",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceRAS GTPases control numerous cellular processes, but identifying which downstream proteins they engage in cells remains challenging. Growth factors activate multiple pathways simultaneously, obscuring responses driven by individual RAS family ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Optimal interactions for addressable self-assembly",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2623361123?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492745+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceAddressable self-assembly is a physical process where a collection of distinct building blocks in a fluid spontaneously forms a target structure. It forms the foundation of DNA nanotechnology, and it models how complex molecules assemble ..."
+  },
+  {
+    "score": 3.0,
+    "title": "How fault-zone damage geometry controls earthquake rupture regimes",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2619762123?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492659+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceNatural faults are surrounded by a damage zone that can influence rupture type and intensity, yet its role in earthquake rupture dynamics is poorly constrained. Using laboratory earthquake experiments with controlled off-fault damage ..."
+  },
+  {
+    "score": 5.0,
+    "title": "MRI-based dental maturity in newborns reflects prenatal exposures and predicts timing of primary tooth eruption",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618120123?af=R",
+    "published": "2026-12-08T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492541+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "health",
+        "score": 2.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificancePrimary tooth development begins before birth and is shaped by intrauterine experience, with consequences for eruption timing, enamel quality, childhood caries, and lifelong oral health. Yet newborn dentition has been difficult to study ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492509+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "spatiotemporal",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Programmable symbiotic 3D biointerfaces for volumetric tissue interrogation",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2615830123?af=R",
+    "published": "2026-12-09T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492427+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceBioelectronic interfaces capable of accessing signals throughout three-dimensional (3D) tissues are important for tissue engineering and organ-on-chip systems. However, existing technologies are often limited to surface recordings or require ..."
+  },
+  {
+    "score": 7.0,
+    "title": "Giant magnetocaloric effect in a high-spin Shastry–Sutherland dipolar magnet",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2603196123?af=R",
+    "published": "2026-12-08T08:00:00Z",
+    "collected_at": "2026-12-10T16:54:13.492214+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br />SignificanceIn the design of advanced magnetic refrigerants, simultaneously achieving an ultra-low cooling temperature and a large entropy change remains a significant challenge. Frustrated magnets have recently emerged as promising sub-Kelvin coolants. ..."
+  },
+  {
+    "score": 7.0,
+    "title": "Contributions of biodiversity genomics and bioinformatics to Africa’s One Health plans",
+    "link": "https://www.nature.com/articles/s41893-026-01995-5",
+    "published": "2026-12-10",
+    "collected_at": "2026-12-10T16:54:11.834249+00:00",
+    "feed_title": "Nature Sustainability",
+    "rss_url": "https://www.nature.com/natsustain.rss",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "health",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Sustainability, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41893-026-01995-5\">doi:10.1038/s41893-026-01995-5</a></p>Biodiversity is a critical component of ecosystems, supporting the collective health of animals, humans, plants and the environment. This Review explores the contributions of biodiversity genomics and bioinformatics in building and strengthening One Health efforts across Africa."
+  },
+  {
+    "score": 6.0,
+    "title": "Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili",
+    "link": "https://www.nature.com/articles/s41467-026-80225-0",
+    "published": "2026-12-10",
+    "collected_at": "2026-12-10T16:54:10.519326+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80225-0\">doi:10.1038/s41467-026-80225-0</a></p>Researchers discovered that an archaeon living in extreme environments builds type IV surface filaments by stochastic assembly of two different proteins, creating an irregular surface while preserving the underlying core structure."
+  },
+  {
+    "score": 3.0,
+    "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+    "link": "https://www.nature.com/articles/s41467-026-79835-5",
+    "published": "2026-12-10",
+    "collected_at": "2026-12-10T16:54:10.519140+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79835-5\">doi:10.1038/s41467-026-79835-5</a></p>The study reveals how the brain predicts physical events by simulating object dynamics, combining real-time tracking with early prediction to efficiently allocate cognitive resources."
+  },
+  {
+    "score": 3.0,
+    "title": "High-temperature superconductivity in Nd<sub>0.85</sub>Sr<sub>0.15</sub>NiO<sub>2</sub> membranes under pressure",
+    "link": "https://www.nature.com/articles/s41586-026-11385-8",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.995029+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11385-8\">doi:10.1038/s41586-026-11385-8</a></p>High-pressure measurements of freestanding infinite-layer nickelate membranes show a linear increase in superconducting transition temperature."
+  },
+  {
+    "score": 3.0,
+    "title": "Reaction-generated Zn<sub>3</sub>(OH)<sub>3</sub>–Cu interfaces for CO<sub>2</sub> hydrogenation to methanol",
+    "link": "https://www.nature.com/articles/s41586-026-11307-8",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994947+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11307-8\">doi:10.1038/s41586-026-11307-8</a></p>An integrated approach shows that water in CO2 hydrogenation to methanol converts Zn in a CuZn catalyst surface into mobile Zn3(OH)3 motifs, forming a Zn3(OH)3–Cu interface as the active site."
+  },
+  {
+    "score": 10.0,
+    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+    "link": "https://www.nature.com/articles/s41586-026-11361-2",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994911+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "warming",
+        "score": 2.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      },
+      {
+        "keyword": "temperatures",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11361-2\">doi:10.1038/s41586-026-11361-2</a></p>End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening."
+  },
+  {
+    "score": 3.0,
+    "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+    "link": "https://www.nature.com/articles/s41586-026-11374-x",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994561+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11374-x\">doi:10.1038/s41586-026-11374-x</a></p>Over 20 years of autonomous driving development provides a mature case study from which to examine the pursuit of safe and scalable autonomy."
+  },
+  {
+    "score": 4.0,
+    "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+    "link": "https://www.nature.com/articles/s41586-026-11296-8",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994481+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "energy",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11296-8\">doi:10.1038/s41586-026-11296-8</a></p>A positional-selective molecular enrichment strategy is used to stabilize wide-bandgap perovskites for high-performance perovskite/silicon tandem solar modules, supporting standard-compliant tandem vehicle-integrated photovoltaics as an auxiliary energy route for global sustainable mobility."
+  },
+  {
+    "score": 5.0,
+    "title": "Rapid global growth and intensification of dengue since 1990",
+    "link": "https://www.nature.com/articles/s41586-026-11419-1",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994450+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "expansion",
+        "score": 3.0
+      },
+      {
+        "keyword": "growth",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11419-1\">doi:10.1038/s41586-026-11419-1</a></p>A reconstructed global dengue record shows a 33.9-fold rise in reported cases since 1990, with faster expansion in recently affected regions and increasingly synchronized epidemic cycles worldwide."
+  },
+  {
+    "score": 3.0,
+    "title": "Elephant carcass sheds light on early human tool-making and diet",
+    "link": "https://www.nature.com/articles/d41586-026-03698-5",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994290+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03698-5\">doi:10.1038/d41586-026-03698-5</a></p>A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors. The discovery provides a rare snapshot of the tool use, meat consumption and foraging activities of early humans."
+  },
+  {
+    "score": 3.0,
+    "title": "Quantum-photonic circuits made at chip size by combining materials",
+    "link": "https://www.nature.com/articles/d41586-026-03933-z",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994255+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03933-z\">doi:10.1038/d41586-026-03933-z</a></p>Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could provide a route towards compact quantum-photonic technologies using a common manufacturing platform."
+  },
+  {
+    "score": 3.0,
+    "title": "Peak crisis for Cuban science as power cuts bite",
+    "link": "https://www.nature.com/articles/d41586-026-03457-6",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994145+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "island",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03457-6\">doi:10.1038/d41586-026-03457-6</a></p>US-imposed sanctions against the island nation are having a major impact on its science sector."
+  },
+  {
+    "score": 5.0,
+    "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+    "link": "https://www.nature.com/articles/d41586-026-03617-8",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994106+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "warming",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03617-8\">doi:10.1038/d41586-026-03617-8</a></p>An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming."
+  },
+  {
+    "score": 3.0,
+    "title": "Daily briefing: How much water does AI really consume?",
+    "link": "https://www.nature.com/articles/d41586-026-04049-0",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:09.994042+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04049-0\">doi:10.1038/d41586-026-04049-0</a></p>Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery."
+  },
+  {
+    "score": 8.0,
+    "title": "Strengthening scholarly contribution in a changing publishing landscape",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002707?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.779894+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 9 December 2026</p><p><b>Source:</b> Landscape and Urban Planning</p><p>Author(s): Christian Albert, Iryna Dronova, Weiqi Zhou</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Risks of stranded assets in the livestock industry: Pathways for adaptive management of land use",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005466?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.646235+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Jianxin Guo, Kaiwei Zhu, Xiaoling Song, Jiangjing Zhou</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Decoupling land degradation from coal extraction? Policy-guided land-use trajectories in China’s Shendong coalfield",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005508?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.646212+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Chao Chen, Yanling Zhao, Yibo Yuan</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Beyond fragmentation: Cluster farming, input bundles, sustainable practices, and harvest losses in Ethiopia",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005363?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.646184+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Guyo Godana Dureti</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Do property rights influence households’ resilience to climate change? Insights from WAEMU land tenure systems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S026483772600548X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.646158+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Abra Nicole Awume, Essossinam Ali</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Structural drivers and land-user motivations shaping landscape change in Alentejo, Portugal: A qualitative analysis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005399?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:09.646103+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Selma B. Pena, Francesca Poggi, Patrícia Pereira, Ana Müller, Natália Cunha, Cecília Delgado, Iva Miranda Pires, Beatriz Romão</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Mitigating spatial non-stationarity in crop yield modeling: a process-based regionalization framework using multi-source geospatial data",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/15481603.2026.2773160?af=R",
+    "published": "2026-12-09T05:51:26Z",
+    "collected_at": "2026-12-10T16:54:09.066426+00:00",
+    "feed_title": "tandf: GIScience & Remote Sensing: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgrs20",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "Volume 63, Issue 1, December 2026<br />. <br />"
+  },
+  {
+    "score": 5.0,
+    "title": "Groundwater machine-learning skill can be overstated under common validation and baseline practices",
+    "link": "https://www.nature.com/articles/s43247-026-04299-w",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:07.490595+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04299-w\">doi:10.1038/s43247-026-04299-w</a></p>Few groundwater machine-learning studies report spatial holdout tests or last-observation baselines, according to a review of 532 papers. In re-analyses of open datasets, mapping performance fell under spatial holdout, and the last observed level recovered most short-term groundwater-level forecasting skill."
+  },
+  {
+    "score": 17.0,
+    "title": "Climatic roofs for scalable urban cooling and energy resilience in tropical cities",
+    "link": "https://www.nature.com/articles/s43247-026-04112-8",
+    "published": "2026-12-09",
+    "collected_at": "2026-12-10T16:54:07.490548+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      },
+      {
+        "keyword": "temperatures",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04112-8\">doi:10.1038/s43247-026-04112-8</a></p>Hybrid climatic roofs reduced surface temperatures by up to 8.4 °C, ambient temperatures by 4.5 °C and cooling energy demand by 74% across tropical cities, based on 14 advanced heat-mitigation strategies evaluated in Kolkata and validated across five additional tropical cities."
+  },
+  {
+    "score": 6.0,
+    "title": "15-minute dystopia: Discursive narratives and public protest against the 15-Minute City",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011522?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.367860+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): M. Reza Shirazi</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Factors associated with artificial intelligence adoption among U.S. local governments: Evidence from a national survey",
+    "link": "https://www.sciencedirect.com/science/article/pii/S026427512601156X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.367838+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Julius A. Nukpezah</p>"
+  },
+  {
+    "score": 15.0,
+    "title": "Do smart city pilots promote urban green competitiveness? Evidence from double/debiased machine learning",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011431?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.367806+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "green",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "machine",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Hongyuan Shen, Junyi Zhu, Panyu Xiong</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "The Triple Burden of Summer: Present and Future Heat, Cold, and Humidity Risks in Vulnerable Homes of an Oceanic Climate",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015003?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.191792+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 9 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Zhiting Chen, Kimberley Clare O’Sullivan, Nevil Pierse</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Experimental and numerical research on equivalent thermal resistance of three-dimensional attic airspaces heated from below",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326014927?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.191755+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Wenfang He, Huanchen Zhao, Jing Xiu, Lai Wei, Yanfeng Liu</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Experimental and numerical investigation of particle dispersion and ventilation performance in a full-scale train carriage: Effects of thermal manikins",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015015?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.191728+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Xidi Huang, Hui Chi, Zixuan Chen, Yipeng Jiang, Yanbo Wen, Ruiyuan Huang</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Thinking inside the box: A review and framework for interpreting psychrometric regions in thermal comfort research",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326014666?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.191689+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 10 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Ahmad Syahid, Hom Bahadur Rijal, Siti Aisyah Damiati</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Trajectory-driven technology management: Uncovering UAV flight patterns and spatial distributions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826003887?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-10T16:54:07.024088+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: January 2027</p><p><b>Source:</b> Applied Geography, Volume 198</p><p>Author(s): Wenwei Tan, Jiaoe Wang, Delin Du, Zhuo Chen, Yuehan Yang, Chenchen Xu</p>"
+  },
+  {
     "score": 11.0,
     "title": "Seasonal outdoor thermal comfort thresholds for public outdoor spaces in Shanghai: The role of thermal and non-thermal factors",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004888?dgcid=rss_sd_all",
