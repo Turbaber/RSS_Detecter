@@ -1,5 +1,541 @@
 [
   {
+    "score": 15.0,
+    "title": "Intensifying extreme heat in urban agglomerations: Evidence from cities across climate zones in China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004554?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:24.744526+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Junjie Bian, Ke Peng, Chaosu Li, Zeyun Deng</p>"
+  },
+  {
+    "score": 20.0,
+    "title": "Influence of thermal source area size on modelling urban heat island intensity and land cover relationships across Local Climate Zones",
+    "link": "https://www.sciencedirect.com/science/article/pii/S221209552600492X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:24.744493+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: December 2026</p><p><b>Source:</b> Urban Climate, Volume 70</p><p>Author(s): Percy Y. Rakoto, Amy L. Griffin, Alan Both</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Healthy Tree Canopies for Multifunctional Urban Forests: Linking Leaf Area, Vitality and Ecosystem Services Across Urban Tree Species",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005650?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:24.651446+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Urban Forestry & Urban Greening</p><p>Author(s): Somidh Saha, Thorsten Lippka, Sven König, Jan Totzki</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "Inferring intra-building use distribution leveraging generative pre-trained transformers",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010516?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:24.164573+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "distribution",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 12 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Kim Ole Schwilp, Daniel Oeter</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "The Emotional Value of Sulfate-Related Air Pollution: Global Evidence from Machine Learning and Climate Projections",
+    "link": "https://www.sciencedirect.com/science/article/pii/S221067072601084X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:24.164540+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "machine",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 12 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Chao Li, Jiaxu Zhang, Alexander Ryota Keeley, Shunsuke Managi</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "From heat to design: the thermodynamic liberation of carbon fibers",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2095927326015240?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:23.895580+00:00",
+    "feed_title": "ScienceDirect Publication: Science Bulletin",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/20959273",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Science Bulletin</p><p>Author(s): Fengxiang Chen, Ming Chen, Xiaobo Wu, Zhicheng Shi, Weilin Xu</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej4830?af=R",
+    "published": "2026-12-11T08:00:00Z",
+    "collected_at": "2026-12-12T16:56:23.788732+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "heterogeneity",
+        "score": 1.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "TRPM8 afferents are essential for steady-state, not transient, innocuous thermal sensing",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef4511?af=R",
+    "published": "2026-12-11T08:00:00Z",
+    "collected_at": "2026-12-12T16:56:23.788651+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 6.0,
+    "title": "Physical limits of dry-air lid regulation on extreme humid heat at marine-desert interfaces",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael0100?af=R",
+    "published": "2026-12-11T08:00:00Z",
+    "collected_at": "2026-12-12T16:56:23.788621+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Intensified intramonthly-scale thermal volatility in lakes",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R",
+    "published": "2026-12-11T08:00:00Z",
+    "collected_at": "2026-12-12T16:56:23.788430+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeb7781?af=R",
+    "published": "2026-12-11T08:00:00Z",
+    "collected_at": "2026-12-12T16:56:23.788328+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 50, December 2026. <br />"
+  },
+  {
+    "score": 4.0,
+    "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726005961?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:23.283588+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Alex Saunders, Jonathan Giezendanner, Beth Tellman, Dan Slayback, Frederick Policelli, Rui Zhang, Rohit Mukherjee</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China",
+    "link": "https://www.nature.com/articles/s42949-026-00494-y",
+    "published": "2026-12-12",
+    "collected_at": "2026-12-12T16:56:22.962150+00:00",
+    "feed_title": "npj Urban Sustainability",
+    "rss_url": "https://www.nature.com/npjurbansustain.rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>npj Urban Sustainability, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/s42949-026-00494-y\">doi:10.1038/s42949-026-00494-y</a></p>Regulatory policy issuance, cross-domain policy attention, and urban carbon-emission intensity in China"
+  },
+  {
+    "score": 4.0,
+    "title": "Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors",
+    "link": "https://www.nature.com/articles/s41467-026-80776-2",
+    "published": "2026-12-12",
+    "collected_at": "2026-12-12T16:56:22.845768+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "density",
+        "score": 2.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80776-2\">doi:10.1038/s41467-026-80776-2</a></p>Future electronics need lead-free multilayer ceramic capacitors for high-density energy storage. Here, the authors show that a strategy called confined homogenization improves breakdown electric field and reduces energy loss, achieving an energy density of 20.38 J cm−3 and 84.74% efficiency."
+  },
+  {
+    "score": 17.0,
+    "title": "Urban park use and visitor-origin composition under extreme heat in the U.S. Sun Belt",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002768?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:22.299925+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "park",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Landscape and Urban Planning, Volume 280</p><p>Author(s): Xiwei Shen, Jie Kong, Rui Wang</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Beyond individual decisions: How network structure shapes farmland transfer and land concentration in rural China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005442?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:22.173682+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "rural",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Tingting Fang, Yihu Zhou, Lei Wang, Xuejun Duan, Cifang Wu</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Station–city Oriented Lens in Integration and Development (SOLID): A data-informed evaluation system from a human-centred perspective",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005521?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:22.173655+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Linxi Qu, Jingmeng Lei, Yu Ye</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "The impact of architectural color on spatial vitality from the perspective of multidimensional street view perception",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005326?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:22.173622+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Maoting Shen, Yongming Huang, Ryosuke Shimoda</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Climate vulnerability of agricultural-water heritage in the Yangtze and Mekong deltas",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005478?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:22.173586+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Chao Chen</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Discovering spatial and socioeconomic patterns of public views on transportation facilities: A prompt-based LLM approach",
+    "link": "https://www.sciencedirect.com/science/article/pii/S019897152600178X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:20.952864+00:00",
+    "feed_title": "ScienceDirect Publication: Computers, Environment and Urban Systems",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01989715",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "socioeconomic",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Computers, Environment and Urban Systems, Volume 133</p><p>Author(s): Yingrui Zhao, Kathleen Stewart</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "National mapping of China's urban villages with rooftops and population based on VHR satellite imagery and deep semantic segmentation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0198971526001808?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:20.952830+00:00",
+    "feed_title": "ScienceDirect Publication: Computers, Environment and Urban Systems",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01989715",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "population",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Computers, Environment and Urban Systems, Volume 133</p><p>Author(s): Shiying Yuan, Bowen Niu, Yinghui Sun, Weiru Zhou, Yukun Chen, Xuan Zhou, Yuxuan Ren, Yifang Zhang, Haocheng Kong, Boan Chen, Bingbo Gao, Jianyu Yang, Xiaolu Yan, Fengqin Yan, Jianhua Gong, Gaofei Yin, Jianxi Huang, Jiantao Liu, Quanlong Feng</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Near real time reconstruction of multilevel tropical cyclone wind fields at hurricane resolving scales",
+    "link": "https://www.nature.com/articles/s43247-026-04261-w",
+    "published": "2026-12-12",
+    "collected_at": "2026-12-12T16:56:20.881293+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04261-w\">doi:10.1038/s43247-026-04261-w</a></p>A machine-learning reconstruction framework provides hurricane-resolving, multilevel tropical cyclone wind fields in near real time, improving estimates of peak winds and storm structure."
+  },
+  {
+    "score": 9.0,
+    "title": "A Site-Specific Point-Cloud-to-CFD Workflow for Assessing Wind-Thermal Heterogeneity around an Urban Heritage Tree",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015052?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-12T16:56:20.679738+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "heterogeneity",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 11 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Yangyang Yuan, Sidan Yao, Yuyang Zhu, Jingwen Mao, Qianyu Hong, Shuge Su, Ruijun Wang</p>"
+  },
+  {
     "score": 17.0,
     "title": "Height-matched assessment of compound heat exposure and near-ground pollen deposition potential for children in urban parks",
     "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010814?dgcid=rss_sd_all",
