@@ -1,5 +1,397 @@
 [
   {
+    "score": 3.0,
+    "title": "Governing urban forestry to meet diverse stakeholder interests using a data-driven participatory approach",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005686?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:51.339607+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 January 2027</p><p><b>Source:</b> Urban Forestry & Urban Greening, Volume 128</p><p>Author(s): Johanna Thunborg, Daniel Martey Junior Mensah, Johanna Lundström, Alexander Olsson, Adam Felton, Karin Öhman</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+    "link": "https://www.nature.com/articles/s41467-026-80489-6",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.228308+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "growth",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80489-6\">doi:10.1038/s41467-026-80489-6</a></p>How pollen tubes maintain cell wall integrity during growth and heat stress remains unclear. Here, the authors show that PRX65-regulated ROS promote VGD1 secretion and pectin remodeling, supporting pollen tube integrity and heat resilience."
+  },
+  {
+    "score": 3.0,
+    "title": "Synthesis of molecular 3-ravel and Solomon cage",
+    "link": "https://www.nature.com/articles/s41467-026-80625-2",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.228234+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80625-2\">doi:10.1038/s41467-026-80625-2</a></p>The Solomon link and molecular ravel remain highly relevant in supramolecular chemistry but most Solomon links are composed of two identical macrocycles, with none example reported that are constructed from dimeric cages. Here, the authors design specific ligand and building blocks and demonstrate the construction of a 3-ravel, triply-interlocked cages, a Solomon cage, and an organometallic cage."
+  },
+  {
+    "score": 10.0,
+    "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
+    "link": "https://www.nature.com/articles/s41558-026-02818-3",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.130532+00:00",
+    "feed_title": "Nature Climate Change",
+    "rss_url": "https://www.nature.com/nclimate.rss",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      },
+      {
+        "keyword": "heatwaves",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Climate Change, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02818-3\">doi:10.1038/s41558-026-02818-3</a></p>Marine heatwaves (MHWs) are typically considered in terms of duration and intensity, yet their spatial structure influences the impacts of these events. This work shows improved representation of mesoscale dynamics in high-resolution simulations, providing better representation of extratropical MHWs."
+  },
+  {
+    "score": 4.0,
+    "title": "Artificial intelligence drives divergent emission futures",
+    "link": "https://www.nature.com/articles/s41558-026-02793-9",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.130497+00:00",
+    "feed_title": "Nature Climate Change",
+    "rss_url": "https://www.nature.com/nclimate.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Climate Change, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02793-9\">doi:10.1038/s41558-026-02793-9</a></p>Artificial intelligence could reshape emissions in many ways yet estimates of this are absent in most climate futures. Using expert elicitation and an integrated assessment model, researchers estimate the range of such impacts by 2040, considering several technology change and policy eventualities."
+  },
+  {
+    "score": 9.0,
+    "title": "The UN loses a science-focused leader at a time of peril",
+    "link": "https://www.nature.com/articles/d41586-026-03982-4",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.074438+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03982-4\">doi:10.1038/d41586-026-03982-4</a></p>António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s principles."
+  },
+  {
+    "score": 3.0,
+    "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+    "link": "https://www.nature.com/articles/s41586-026-11526-z",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-16T13:29:48.074399+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11526-z\">doi:10.1038/s41586-026-11526-z</a></p>Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>"
+  },
+  {
+    "score": 5.0,
+    "title": "Retraction notice to \"Towards a concept of sustainable housing provision in Ukraine\" [Land Use Policy 122 (2022) 106370]",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726004126?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:47.886916+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 15 December 2026</p><p><b>Source:</b> Land Use Policy</p><p>Author(s): Andrii Shcherbyna</p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Afforestation capacity of agricultural land and the pathway to net zero emissions in Australia: A coupled model investigation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005545?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:47.886869+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Martin Nolan, Yingying Lu, George Verikios</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Preventive governance of industrial land contamination: Firm-level evidence from China's soil pollution hazard investigation policy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005533?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:47.886841+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): Xiangyuan Meng, Minke Xu, Shaobin Wang, Mei Lei, Tienan Ju</p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Spatiotemporal patterns of crop landscape fragmentation in China from 2001 to 2024",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/15481603.2026.2772147?af=R",
+    "published": "2026-12-15T05:45:44Z",
+    "collected_at": "2026-12-16T13:29:47.608351+00:00",
+    "feed_title": "tandf: GIScience & Remote Sensing: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgrs20",
+    "matched_keywords": [
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatiotemporal",
+        "score": 1.0
+      }
+    ],
+    "summary": "Volume 63, Issue 1, December 2026<br />. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Mapping the feasibility of decentralised municipal solid waste systems in Kinshasa",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126010449?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637749+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Hamza Kharti, Jérôme Chenal, Ayoub Lahlouh, Maryem Ismaili, Karima Nifa, Rafika Brahmi, Bouali Et-taibi, Mohamed Adou Sidi Almouctar, Mohammed Hlal, Mariem Bounabi, Rida Azmi, El Bachir Diop</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Exploring retail competition and consumer behaviour: An agent-based model of metropolitan retail centres",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011571?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637724+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Ákos Balog, Ron Mahabir, Les Dolega, Gabriele Filomena</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Cruel urbanism: translocal householding and aspirational attachment among internal migrants in Ghana",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012084?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637694+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Daniel Kwame Blija, Raphael Anammasiya Ayambire, Michael Osei Asibey, Owusu Amponsah</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "Neighborhood environment, activity duration in public spaces, and loneliness among older adults in a high-density urban context",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012102?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637679+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "spaces",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Yongchen Zou, Melvin Wong, Pauline E.W. van den Berg, Astrid D.A.M. Kemperman</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Corner geometry and perceptual categorisation: A multiple-sorting study with architects and lay viewers",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011698?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637660+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Nur Yılmaz, Fazilet Duygu Saban</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Household adoption of piped water supply in urban Cameroon: Does women's intra-household decision-making power matter?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012072?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637637+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Totouom Armand, Marius Kamdem, Issaka Diaonadji</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Measuring residential visual quality from indoor and outdoor perspectives",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011583?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.637609+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Yingjing Huang, Yuqing Wang, Ce Hou, Yanhua Yao, Fabio Duarte, Fan Zhang</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Airflow exfiltration through multi-floor trap-seal-depleted outlets induced by upper-floor flushing: Full-scale 34-story experiments across three drainage stack configurations",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015179?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.548122+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 February 2027</p><p><b>Source:</b> Building and Environment, Volume 309</p><p>Author(s): Dehan Liu, Jing Zhao, Jiewen Hou, Yinglin Wang, Faliq Hussain, Yibing Wu, Yingying Fan, Peiang Li, Junjie Liu, Feng Gao</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "From VOC concentrations to perceived odor: An OAV-guided psychophysical framework for evaluating indoor odor",
+    "link": "https://www.sciencedirect.com/science/article/pii/S036013232601509X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-16T13:29:46.548080+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 February 2027</p><p><b>Source:</b> Building and Environment, Volume 309</p><p>Author(s): Jing Xu, Yuanyuan Liu, Xi Qu, Junjie Liu, Lei Fang, Mengqiang Lv</p>"
+  },
+  {
     "score": 15.0,
     "title": "Unveiling contributions of multidimensional urbanization to synergistic reduction of pollution and carbon emissions through explainable AI-informed machine learning",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004967?dgcid=rss_sd_all",
