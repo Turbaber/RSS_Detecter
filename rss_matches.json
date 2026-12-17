@@ -1,5 +1,661 @@
 [
   {
+    "score": 8.0,
+    "title": "A CIM-Based Framework Integrating LCSA and Operations Research for Sustainable Urban Road Corridor Optimization",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010875?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-17T08:29:45.347372+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 15 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Julianna Crippa, Cassia Maria Lie Ugaya</p>"
+  },
+  {
+    "score": 17.0,
+    "title": "Exploring the Influence of Greenspace on Land Surface Temperature of Built-up Local Climatic Zones: An Explainable Machine Learning Approach",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726010917?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-17T08:29:45.347345+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "machine",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 16 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Shikhar Saxena, Sonam Agrawal, Debolina Basu</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Spatial kinetic asymmetry from vibrational strong coupling",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael0857?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143858+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Biogeographic constraints structure ecological interaction outcomes across island ecosystems",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej1957?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143795+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "island",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "The TaBBM-TaWRKY41 module affects starch synthesis and grain quality by regulating embryo and endosperm development in wheat",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei8333?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143743+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 4.0,
+    "title": "Atmospheric nanochar: A distinct form of brown and black carbon",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei7816?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143730+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "form",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Climate shifts on the Chinese Loess Plateau modulate Yellow River sediment load",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143698+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 4.0,
+    "title": "Uncovering the basis of human connectome complexity: The role of neuronal morphology",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef9853?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143577+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "morphology",
+        "score": 2.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Adaptive immune responses to vaccination reflect social status at first exposure in female rhesus macaques",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2593?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:45.143498+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 12, Issue 51, December 2026. <br />"
+  },
+  {
+    "score": 8.0,
+    "title": "Nationwide sub-metre urban tree canopy mapping across 340 Chinese cities with iterative pseudo-label rectification",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726005924?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-17T08:29:45.019291+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Zeqing Wang, Yongqing Bai, Yulong Ding, Yixiang Li, Zhaoming Wu, Feng Zhao, Baipeng Li, Xuan Yang, Xiaoyi Wang, Caixia Liu, Zhengchao Chen</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Detecting and quantifying rare sex in natural populations",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620570123?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:44.959525+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "population",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceDetermining how often, if at all, organisms have sex has implications across biology. Studies often use population genomic data to interrogate the private life of putative asexuals, but the results prove surprisingly inconclusive. We develop a ..."
+  },
+  {
+    "score": 4.0,
+    "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2617054123?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:44.959502+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "growth",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceOur work redefines ribosomal hibernation as a dynamic, growth-integrated process, revealing a layer of translational control that operates actively beyond dormancy. We demonstrate its role in modulating growth on poor carbon sources and, ..."
+  },
+  {
+    "score": 6.0,
+    "title": "The AP-1 transcription factor complex is a signaling-responsive regulator of the neural crest epigenome",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2611519123?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:44.959431+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "population",
+        "score": 3.0
+      },
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceNeural crest cells are a multipotent stem cell population that gives rise to the majority of craniofacial structures during vertebrate development, and their disruption underlies a broad spectrum of congenital disorders. Their formation ..."
+  },
+  {
+    "score": 12.0,
+    "title": "Synergistic deployment of rooftop and facade photovoltaics advances cost-effective building decarbonization in China’s large cities",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2605211123?af=R",
+    "published": "2026-12-16T08:00:00Z",
+    "collected_at": "2026-12-17T08:29:44.959392+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "buildings",
+        "score": 1.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceRooftop photovoltaics (RPV) reduce electricity-related operational emissions from buildings but face spatial and cost constraints in high-density cities. Moving beyond rooftop limitations, we investigate the substantial but underused potential ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Walls support urban biodiversity through contrasting pathways",
+    "link": "https://www.nature.com/articles/s42949-026-00496-w",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:44.705008+00:00",
+    "feed_title": "npj Urban Sustainability",
+    "rss_url": "https://www.nature.com/npjurbansustain.rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>npj Urban Sustainability, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s42949-026-00496-w\">doi:10.1038/s42949-026-00496-w</a></p>Walls support urban biodiversity through contrasting pathways"
+  },
+  {
+    "score": 10.0,
+    "title": "Pyrotechnic threats",
+    "link": "https://www.nature.com/articles/s41893-026-02012-5",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.572908+00:00",
+    "feed_title": "Nature Sustainability",
+    "rss_url": "https://www.nature.com/natsustain.rss",
+    "matched_keywords": [
+      {
+        "keyword": "health",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Sustainability, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41893-026-02012-5\">doi:10.1038/s41893-026-02012-5</a></p>The beauty of fireworks is fleeting, but their impacts on human health, animals and the environment can persist long after the celebrations. Developing more sustainable alternatives can help reconcile safety and environmental concerns with cultural traditions."
+  },
+  {
+    "score": 3.0,
+    "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+    "link": "https://www.nature.com/articles/s41586-026-11437-z",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.398235+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11437-z\">doi:10.1038/s41586-026-11437-z</a></p>The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa."
+  },
+  {
+    "score": 5.0,
+    "title": "FOS binding sites shape evolution of human activity-dependent gene programs",
+    "link": "https://www.nature.com/articles/s41586-026-11432-4",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.398200+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11432-4\">doi:10.1038/s41586-026-11432-4</a></p>Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity."
+  },
+  {
+    "score": 3.0,
+    "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+    "link": "https://www.nature.com/articles/s41586-026-11422-6",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.398015+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11422-6\">doi:10.1038/s41586-026-11422-6</a></p>Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribosomal site, disrupts translation, exploits the absence of specific ribosomal RNA methyltransferases, and provides an adaptable scaffold for antibiotic development."
+  },
+  {
+    "score": 3.0,
+    "title": "Spatial single-cell transcriptome–translatome co-profiling in the ageing brain",
+    "link": "https://www.nature.com/articles/s41586-026-11434-2",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397978+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11434-2\">doi:10.1038/s41586-026-11434-2</a></p>A spatial multi-omic approach, qRIBOmap—enabling detection of translating mRNAs and direct quantification of translation efficiency in situ—identifies widespread transcription–translation shifts during ageing."
+  },
+  {
+    "score": 5.0,
+    "title": "Genome-wide association study of child health and development in Japan",
+    "link": "https://www.nature.com/articles/s41586-026-11450-2",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397954+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "health",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11450-2\">doi:10.1038/s41586-026-11450-2</a></p>A nationwide prospective birth cohort of more than 80,000 children is used to conduct a large-scale population-based genetic study of 1,255 traits using biannual questionnaire surveys and biological and physical measurements collected from both parents and their children."
+  },
+  {
+    "score": 8.0,
+    "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+    "link": "https://www.nature.com/articles/s41586-026-11430-6",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397715+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11430-6\">doi:10.1038/s41586-026-11430-6</a></p>Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes."
+  },
+  {
+    "score": 3.0,
+    "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+    "link": "https://www.nature.com/articles/s41586-026-11395-6",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397695+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11395-6\">doi:10.1038/s41586-026-11395-6</a></p>Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a potentially habitable planet."
+  },
+  {
+    "score": 10.0,
+    "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+    "link": "https://www.nature.com/articles/d41586-026-03856-9",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397620+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03856-9\">doi:10.1038/d41586-026-03856-9</a></p>The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought."
+  },
+  {
+    "score": 5.0,
+    "title": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+    "link": "https://www.nature.com/articles/d41586-026-03955-7",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397598+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "form",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03955-7\">doi:10.1038/d41586-026-03955-7</a></p>Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development."
+  },
+  {
+    "score": 6.0,
+    "title": "Superconductors achieve temperature milestone after decades",
+    "link": "https://www.nature.com/articles/d41586-026-04102-y",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397396+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04102-y\">doi:10.1038/d41586-026-04102-y</a></p>Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures."
+  },
+  {
+    "score": 3.0,
+    "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+    "link": "https://www.nature.com/articles/d41586-026-03861-y",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397359+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03861-y\">doi:10.1038/d41586-026-03861-y</a></p>Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions."
+  },
+  {
+    "score": 4.0,
+    "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+    "link": "https://www.nature.com/articles/d41586-026-04137-1",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:43.397274+00:00",
+    "feed_title": "Nature",
+    "rss_url": "https://www.nature.com/nature.rss",
+    "matched_keywords": [
+      {
+        "keyword": "space",
+        "score": 2.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04137-1\">doi:10.1038/d41586-026-04137-1</a></p>Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners."
+  },
+  {
+    "score": 14.0,
+    "title": "Self-governed or neighbor-dependent? A theory-guided graph neural network for parcel-level urban land surface temperature prediction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0198971526001845?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-17T08:29:42.454173+00:00",
+    "feed_title": "ScienceDirect Publication: Computers, Environment and Urban Systems",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01989715",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Computers, Environment and Urban Systems, Volume 133</p><p>Author(s): Dailuo Zhang, Minwei Zhao, Stephen Law, Jiawang Du, Cai Wu</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Africa’s Agenda 2063 climate policy yields air quality and health benefits beyond the continent",
+    "link": "https://www.nature.com/articles/s43247-026-04306-0",
+    "published": "2026-12-16",
+    "collected_at": "2026-12-17T08:29:42.405981+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "health",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04306-0\">doi:10.1038/s43247-026-04306-0</a></p>Africa’s Agenda 2063 climate policies may improve air quality, mainly by reducing ozone, and could prevent 91,800 premature deaths outside Africa by the 2060 s, with the largest benefits in China and Europe, according to a global climate model simulation and exposure-response functions."
+  },
+  {
+    "score": 3.0,
+    "title": "Mapping the crime, and fear of crime dichotomy: Evidence from the city of Tshwane, South Africa",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826003875?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-17T08:29:42.238942+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: January 2027</p><p><b>Source:</b> Applied Geography, Volume 198</p><p>Author(s): Prof Gregory Breetzke, Rene Stander, Prof Jiri Panek, Prof Inger N. Fabris-Rotelli</p>"
+  },
+  {
     "score": 3.0,
     "title": "Governing urban forestry to meet diverse stakeholder interests using a data-driven participatory approach",
     "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005686?dgcid=rss_sd_all",
