@@ -1,5 +1,241 @@
 [
   {
+    "score": 11.0,
+    "title": "Deciphering urban black carbon dynamics in a middle eastern megacity through mobile monitoring and explainable ensemble learning",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526005043?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:57.569041+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Urban Climate, Volume 71</p><p>Author(s): Niloofar Khanjari, Bijan Yeganeh, Alireza Shakerdonyavi</p>"
+  },
+  {
+    "score": 12.0,
+    "title": "Seasonal and intra-diurnal outdoor thermal performance provided by extensive green roofs under Mediterranean semi-arid conditions: Implications for urban Nature-based Solutions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526005031?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:57.569025+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "green",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Urban Climate, Volume 71</p><p>Author(s): Francisco Sánchez-Cordero, Leonardo Nanía, David Hidalgo García, Esteban Sánchez-Cordero</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "The Side Effects of Climate Mitigation Measures: a Multilevel Analysis of Citizen Experiences in Barcelona and Vienna",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004979?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:57.568992+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Climate",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22120955",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Urban Climate, Volume 71</p><p>Author(s): Gerard Martínez Görbig, Johannes Flacke, Richard Sliuzas, Diana Reckien</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "VIP interneurons control hippocampal place cell remapping through transient disinhibition in novel environments",
+    "link": "https://www.nature.com/articles/s41467-026-81288-9",
+    "published": "2026-12-21",
+    "collected_at": "2026-12-21T08:58:55.693821+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81288-9\">doi:10.1038/s41467-026-81288-9</a></p>Neural mechanisms underlying the rapid formation of new spatial maps in novel environments are not fully understood. Here authors show that hippocampal VIP interneurons are briefly activated when mice explore a new environment. This transient disinhibition speeds up the formation of place cell maps, and both too little and too much VIP activity impair spatial learning."
+  },
+  {
+    "score": 6.0,
+    "title": "A zoning scheme for multiple environmental needs in a changing climate",
+    "link": "https://www.nature.com/articles/s41467-026-81346-2",
+    "published": "2026-12-21",
+    "collected_at": "2026-12-21T08:58:55.693798+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81346-2\">doi:10.1038/s41467-026-81346-2</a></p>A dynamic, globally consistent classification scheme is introduced and discussed to harmonize global climate and ecological zoning. This approach aligns with the UNFCCC reporting requirements, enables consistent bottom-up reporting of GHG emissions, and has the potential for broader application across the Rio Conventions."
+  },
+  {
+    "score": 3.0,
+    "title": "Comprehensive analysis of complete Asian wild boar genome provides insight into domestication",
+    "link": "https://www.nature.com/articles/s41467-026-80718-y",
+    "published": "2026-12-21",
+    "collected_at": "2026-12-21T08:58:55.693777+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "population",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80718-y\">doi:10.1038/s41467-026-80718-y</a></p>Pig domestication reshaped genomes, but complex regions remain poorly understood. This study presents a complete Asian wild boar genome, reveals hidden variation and population history, and highlights TBX19 as a domestication candidate."
+  },
+  {
+    "score": 6.0,
+    "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+    "link": "https://www.nature.com/articles/s41467-026-80482-z",
+    "published": "2026-12-21",
+    "collected_at": "2026-12-21T08:58:55.693748+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80482-z\">doi:10.1038/s41467-026-80482-z</a></p>Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover."
+  },
+  {
+    "score": 3.0,
+    "title": "Sustaining smart mobility in cities: A user-centric approach to post-adoption use",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012047?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:53.687504+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Douglas Mitieka, Rose Luke, Hossana Twinomurinzi, Joash Mageto</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Urban well-being, hidden thresholds: Understanding the nonlinear links between living environments and well-being through a capability approach",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126011728?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:53.687490+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Jia Jia, Wenzhong Zhang, Xiaoqing Zhang, Li Chen, Chuandong Tan, Yiming Hou, Yuhan Chen</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Turkeys don't vote for Christmas: Conditional support for municipal amalgamation among Czech mayors",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012655?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:53.687456+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Michael Haman, Milan Školník, Michal Lošťák</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Vertical compensation or spatial reinforcement? Terrain, age and walking capability in the vertical pedestrian network of Hong Kong",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826003978?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-21T08:58:53.405192+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: January 2027</p><p><b>Source:</b> Applied Geography, Volume 198</p><p>Author(s): Nuo Chen</p>"
+  },
+  {
     "score": 14.0,
     "title": "Climate constraints on walking environments: Linking urban morphology and pedestrian thermal conditions in Shanghai's 15-min cities",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526004918?dgcid=rss_sd_all",
