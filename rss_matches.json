@@ -1,5 +1,357 @@
 [
   {
+    "score": 3.0,
+    "title": "Enhancing urban biodiversity and restoring ecosystems in European municipalities: Common measures and perceived hurdles",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005819?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:08.088167+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Urban Forestry & Urban Greening</p><p>Author(s): Simon S. Moesch, Ellen De Vrieze, Ann S. Krouthén, Daria Sikorska, Nina Drejerska, Piotr Sikorski, Ondřej Mudrák, Lena Neuenkamp, Balázs Deák, Leonie M. Schürmann, Orsolya Valkó, Leonie K. Fischer, Oriol Garcia-Antúnez, Lene Gernow, Paula Gonçalves, Filipa Grilo, Monika Kamenečki, Daniel Krstonošić, Jussi Lampinen, Jean-Christophe Lata</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Stratified Cooling Effects and Driving Factors of Rooftop Greening in Hot and Humid Regions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005807?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:08.088102+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 26 December 2026</p><p><b>Source:</b> Urban Forestry & Urban Greening</p><p>Author(s): Zining Qiu, Qiong Li, Xiaohui Lu, Xuanhua Li, Seping Dai, Jinhong He, Senlin Zheng</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Behavior-calibrated, time-dependent pedestrian routing reveals district-dependent opportunities to reduce modeled heat exposure",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011327?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:07.691643+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Xun Zhang, Kexin Song, Hongwei Zhang, Xidong Wang, Wenlong Yu</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "Integrating a Hydrologically-informed Site Selection Approach with a Simulation – Optimization Framework for Planning Sustainable Urban Drainage Systems in a Rapidly Urbanizing River Basin",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011182?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:07.691610+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Arun Rajasekaran Sankarbalaji, Sreethu Subrahmanian, Elanchezhiyan Duraisekaran, Elango Lakshmanan, Balaji Narasimhan</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Privacy-preserving carbon-aware bi-level decision-support framework for coordinating smart buildings and energy hubs in sustainable urban grids with electric vehicle flexibility",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011194?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:07.691558+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "buildings",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 26 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Allam Maalla, Xiaomin Yin</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "State-led inclusive urbanization and exclusionary housing outcomes: Evidence from China’s new-type urbanization pilot policy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003541?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:06.168394+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "urbanization",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Habitat International, Volume 180</p><p>Author(s): Guangbin Wang, Xi Chen</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "Automated pre-inspection of building energy efficiency from street-view imagery",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015520?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742749+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Yuandong Pan</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "From simulation to selection: effects of surrogate prediction errors on building-envelope retrofit decisions under present and future weather conditions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015532?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742730+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "weather",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Amin Jalilzadeh, Isabella Lucchese, Maria Sara Di Maggio, Jonathan Ciurlanti, Willem van der Spoel, Thaleia Konstantinou, Peter van Oosterom, Azarakhsh Rafiee</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Predicting Perceived Effectiveness of Shading Systems through Supervised Machine Learning in a Warm-Humid Institutional Campus Setting in India",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015519?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742699+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "machine",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Tarun Verma, Niveditha Sudarsanam, Padmanaban Gopalakrishnan</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Physics-feature-enhanced transfer learning for data-efficient natural ventilation prediction across building spaces",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015568?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742675+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "spaces",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Ting Dai, Ali Malkawi, Xu Han, Qingyan Chen</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "Transient exhaust air recirculation in a bi-directional heat recovery ventilation system: definition and tracer-gas measurement of a one-cycle recirculation ratio",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015349?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742651+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "park",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Junghwa Nam, Sowoo Park, Doosam Song</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Graph convolutional network-enhanced gray-box prediction of life-cycle carbon emissions for unseen plane forms in residential buildings",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015556?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742622+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      },
+      {
+        "keyword": "buildings",
+        "score": 1.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 25 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Shuxin Jiang, Yuhao Qiao, Yiyang Ye, Lu Yang, Yan Liu, Liu Yang</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Dynamic occupant responses to indoor olfactory environments: Effects of odor characteristics on perceptual adaptation and physiological responses",
+    "link": "https://www.sciencedirect.com/science/article/pii/S036013232601557X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.742582+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 26 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Xing-Yue Lan, Lian-Jie Song, Jing Lu, Peng Liu, Lei Yao, Nan Zhang</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Beyond residential neighborhoods: How mobility-based environmental exposures explain socioeconomic gradients in mental health in Guangzhou, China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826003917?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-27T08:53:05.646171+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "health",
+        "score": 2.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      },
+      {
+        "keyword": "socioeconomic",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Applied Geography, Volume 199</p><p>Author(s): Lin Zhang, Suhong Zhou, Mei-Po Kwan</p>"
+  },
+  {
     "score": 17.0,
     "title": "How block-scale building-green space configurations shape the balance between vegetation carbon sequestration and cooling energy savings: Evidence from Hangzhou",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526005146?dgcid=rss_sd_all",
