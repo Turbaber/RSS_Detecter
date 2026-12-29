@@ -1,5 +1,297 @@
 [
   {
+    "score": 14.0,
+    "title": "Probabilistic detection of urban thermal anomalies using uncertainty-normalized Gaussian process residuals",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011054?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:55.065956+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "park",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 27 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): YeJe Park, Taeyoon Kim, Jaekyoung Kim</p>"
+  },
+  {
+    "score": 22.0,
+    "title": "Coupling RF-CA-Markov and XGBoost-SHAP to Link Land Cover Change with Summer Daytime Surface Urban Heat Island Intensity in Hangzhou, China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011418?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:55.065930+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 28 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Qice Liang, Haiping Xia, Hao Hou</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "A statistical downscaling approach for urban air temperature",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011431?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:55.065889+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 28 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Zongchi Fu, Xiaoqin Liu, Chunyang Zhu, Zhujun Zhao, Suzhen Chen, Zhenfeng Zhai, Shuliang Zhao, Dongmei Wu</p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Breaking through the energy density bottleneck for practical zinc-ion batteries",
+    "link": "https://www.sciencedirect.com/science/article/pii/S209592732601604X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:54.853743+00:00",
+    "feed_title": "ScienceDirect Publication: Science Bulletin",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/20959273",
+    "matched_keywords": [
+      {
+        "keyword": "density",
+        "score": 2.0
+      },
+      {
+        "keyword": "energy",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 27 December 2026</p><p><b>Source:</b> Science Bulletin</p><p>Author(s): Changhaoyue Xu, Shuangxiu Cao, Xuemei Zhang, Qiang Tang, Ziyu Zhou, Pan Zeng, Paul Takyi-Aninakwa, Yingze Song, Jingyu Sun, Wenlong Cai</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Polluted water, abandoned fields: Environmental injustice and farmland-use decisions in China’s river basin communities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005661?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:53.743986+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Chongjia Luo, Hui Du, Kunxiao Ni, Qingyong Zhang, Huanhuan Zheng</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Assessing the sustainability and driving mechanisms of China's built-up land systems through a pattern–process–function framework",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003565?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:53.486873+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Habitat International, Volume 180</p><p>Author(s): Wenqin Ji, Guanghui Jiang, Shengdong Yang, Min Wang, Xinyi Wang</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Resilience–stress balance in 15-minute communities: A community-scale assessment in Urumqi, China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012606?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.285508+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Hanqing Bao, Lukas W. Lehnert</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Falling leaves, enduring roots: Older adults' end-of-life expectations and translocal deathscapes after rural-to-urban resettlement in China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012382?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.285478+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Huiyuan Pang, Bettina van Hoven, Maria Ioannou</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Reframing public participation in planning and urban regeneration through social media: Insights from a systematic review",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012539?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.285453+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Houwei Fu, Chen Zhong, Susan Moore</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Know-why urban planning: A critical review of paradigm evolution and emerging roles of knowledge graphs and large language models",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012552?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.285416+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Linling Duan, Xianfei Yin, Ke Zhao</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Effect of ventilation mode on in-cabin PM<sub>2.5</sub> during on-road driving: a within-vehicle comparison of recirculation, outdoor-air, and automatic modes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015635?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.199728+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 28 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Ho-Hyeong Yang, Jun Jeong, Se-Hyeon Lee, Ho-Hyun Kim</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Assessing EV-supported residential electricity resilience under extreme weather-induced outages",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015581?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-29T09:39:52.199682+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 28 December 2026</p><p><b>Source:</b> Building and Environment</p><p>Author(s): Shihong Zhang, Zhengfei Zheng, Jinyue Yan, Borong Lin, Zhe Wang</p>"
+  },
+  {
     "score": 8.0,
     "title": "Aerosol-based atmospheric boundary layer height determination through digital image analysis with data from low-cost mobile-phone sensors in urban environments",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526005122?dgcid=rss_sd_all",
