@@ -1,5 +1,581 @@
 [
   {
+    "score": 3.0,
+    "title": "Growing but moderate impacts of biogenic volatile organic compounds to ozone pollution in greening Guangdong-Hong Kong-Macao Greater Bay Area over the last decade",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005832?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:23.562507+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 30 December 2026</p><p><b>Source:</b> Urban Forestry & Urban Greening</p><p>Author(s): Bowen Cui, Yiang Chen, Chaofan Xian, Yang Yao, Mingyun Hu, Xuewei Shi, Xingcheng Lu, Zhiyun Ouyang, Weiqi Zhou</p>"
+  },
+  {
+    "score": 15.0,
+    "title": "Overlooked compound heat–pollution exposure risk during urban cycling: A lightweight sensing and prediction framework",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011509?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:23.164399+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 29 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Chang Xi, Li Wang, Zijie Zeng, Shi-Jie Cao</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Governing AI in Smart and Sustainable Cities: A Grounded Theory of Municipal Policy Enactment Across Five Governance Contexts",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011492?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:23.164374+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 29 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Anne David, Tan Yigitcanlar</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Toward equitable and sustainable urban services: Soft–Hard convergence and the 2019 Action Plan in 299 Chinese cities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011510?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:23.164354+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 30 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Zekun Fan, Zhihao He, Zhong Zhang, Weidong Qu</p>"
+  },
+  {
+    "score": 16.0,
+    "title": "Planning the shared urban subsurface for low-carbon cooling in high-density coastal cities: a district-scale assessment of ground source heat pumps in Hong Kong and Macau",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011480?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:23.164284+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 January 2027</p><p><b>Source:</b> Sustainable Cities and Society, Volume 154</p><p>Author(s): Jinze Xu, Ran Li, Zhangxin Chen</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Physics-informed integrated retrieval of land surface temperature and emissivity from airborne LWIR hyperspectral imagery",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726006097?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:22.461977+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Du Wang, Li-Qin Cao, Hai-Yang Xiong, Wei Ban, Yan-Fei Zhong</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "The analytical solution to multiscale geographically weighted regression",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2636385124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.393223+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      },
+      {
+        "keyword": "economic",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceMultiscale geographically weighted regression (MGWR) is a widely used framework for modeling spatially varying relationships, with applications across the environmental, social, and economic sciences. Yet its estimation relies on an iterative ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Stochastic Pcdhγ isoforms cooperate with γC4 to prevent neuronal apoptosis",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2636080124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.393201+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceHow cell-surface recognition contributes to neuronal survival during development remains poorly understood. Here, we show that stochastic Pcdhγ isoforms cooperate with the essential survival factor γC4 to prevent neuronal apoptosis. Our ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Evidence for superconductivity at 190 K in a pressure-overdoped cuprate",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2635593124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.393173+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "temperature",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificancePressure is a powerful tool for modifying electronic properties of materials, and has long been used as an experimental parameter for studying high temperature (Tc) cuprate superconductors. Anomalous pressure-induced increases inTchave been ..."
+  },
+  {
+    "score": 6.0,
+    "title": "Evolutionary implications of phenotype switching for growth and survival of tumors in stochastic environments",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2629364124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.393043+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "growth",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceTumors evolve under constantly changing environmental conditions, to which they adapt primarily via epithelial–mesenchymal plasticity. However, the impact of fluctuating environment on tumor growth and phenotypic composition remains elusive. ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Cryo-EM structures of human Orai1 reveal a hexameric CRAC channel and unexpected assembly heterogeneity",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2624715124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.392949+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "heterogeneity",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceStore-operated Calcium (Ca2+) entry through Ca2+release-activated Ca2+(CRAC) channels is essential for human immune responses, yet our structural understanding has long relied on the invertebrate homologDrosophilaOrai, which has been ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Structure and inhibition of the sperm TMEM95–FIMP complex in mammalian fertilization",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2618968124?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.392840+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "development",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceHuman development begins with a single moment of cellular intimacy: the fusion of sperm and an egg. This process depends on a set of sperm proteins, including transmembrane protein 95 (TMEM95), whose molecular functions have remained poorly ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Can social capital remedy structural inequality? Economic mobility in a longitudinal population-scale social network",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2605016123?af=R",
+    "published": "2026-12-30T08:00:00Z",
+    "collected_at": "2026-12-31T09:29:22.392645+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "inequality",
+        "score": 1.0
+      },
+      {
+        "keyword": "economic",
+        "score": 1.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceWe unpack how structural inequality and social capital jointly shape economic mobility. While each has been studied in isolation, their combined effect over time remains poorly understood. We leverage population-scale social network data to ..."
+  },
+  {
+    "score": 10.0,
+    "title": "Tree shade where walking matters: space syntax, street greenery, and pedestrian movement in Adelaide CBD",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002987?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.681346+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Landscape and Urban Planning, Volume 280</p><p>Author(s): Mina Safizadeh, Ehsan Sharifi, Katharine Bartsch, Tetsuya Yaguchi</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Rejoinder: Clarifying the limitations of quantified rules in urban forestry",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0169204626002975?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.681312+00:00",
+    "feed_title": "ScienceDirect Publication: Landscape and Urban Planning",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01692046",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Landscape and Urban Planning, Volume 280</p><p>Author(s): Peter Duinker, Christian Messier, Manuel Esperon-Rodriguez, Jürgen Bauhus</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005910?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582546+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Land Use Policy, Volume 174</p><p>Author(s): </p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Government land supply and price dynamics in Ghana’s vested lands: A transaction cost approach",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005879?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582510+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Alexander Sasu, Benjamin Kwakye, Judith-Alice Sasu, Prince Charles Acquah</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Railway greenways as land-use policy instruments: Assessing territorial differences across municipalities in Andalusia (Spain)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005727?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582485+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Antonio Gavira Narváez, Rafael Fernando Vega Pozuelo, Javier López Otero</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "How are peatland transitions traced in Sumatra? Remote sensing evidence across policy shifts",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005818?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582459+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Agustiyara Agustiyara, Gerbrand Koren, Gábor Timár, Balázs Székely</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Armed conflict and its linkage with land use in global borderlands",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005843?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582434+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Chiwei Xiao, Zhiming Feng</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Institutional coalescence and performative governance in urban wetland encroachment: Evidence from Ghana",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005739?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:20.582402+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Serwaa Akoto Bawua, Clement Kwang, Gerald Albert Baeribameng Yiran, Joseph Boakye, Martin Oteng-Ababio</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "A dominant-response identification framework for spatial diagnosis of cultivated land fragmentation: a case study of the Yellow River Basin",
+    "link": "https://www.tandfonline.com/doi/full/10.1080/15481603.2026.2783857?af=R",
+    "published": "2026-12-29T10:12:45Z",
+    "collected_at": "2026-12-31T09:29:20.233810+00:00",
+    "feed_title": "tandf: GIScience & Remote Sensing: Table of Contents",
+    "rss_url": "https://www.tandfonline.com/feed/rss/tgrs20",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "Volume 64, Issue 1, December 2027<br />. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Recursive living labs for the digital and socio-ecological twin transition: Toward a city-regional governance infrastructure",
+    "link": "https://www.sciencedirect.com/science/article/pii/S026427512601259X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:19.539375+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Merle Müller-Hansen, Lea Loretta Zentgraf, Tabea Bork-Hüffer</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Exploring municipal land ownership and land banking practices in Germany",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012746?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:19.539320+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Melissa Münster</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Social capital and socio-cultural security in Iranian new towns: From structural relationships to resident typologies",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012345?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:19.539300+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Kimia Ghasemi</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "Geometric representations in public participation GIS: Connections to spatial cognition, environmental justice, and smart city planning",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012618?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:19.539282+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "environmental",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Cities, Volume 181</p><p>Author(s): Mahsa Tarashkar, Salman Qureshi</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Aging, land-use composition, and housing vacancies: Empirical evidence from South Korea",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012114?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2026-12-31T09:29:19.539235+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "park",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Jinyhup Kim, Hyeon-Taek Park, Hyeok-Jin Kwon, Gyu-Tae No, Do-Gyeong Kim, Ju-Hee Shim</p>"
+  },
+  {
     "score": 6.0,
     "title": "Meteorology rather than co-pollutants predicts daily PM<sub>2.5</sub> in coastal Navi Mumbai, India: Multi-Station evidence on boundary-layer stagnation and early warning",
     "link": "https://www.sciencedirect.com/science/article/pii/S2212095526005067?dgcid=rss_sd_all",
