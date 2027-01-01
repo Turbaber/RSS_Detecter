@@ -1,5 +1,661 @@
 [
   {
+    "score": 11.0,
+    "title": "Outdoor warming masks unequal indoor heat burdens in naturally ventilated buildings",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011546?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:07.571332+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "warming",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "buildings",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 30 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Xinsen Wang, Guoqiang Xu, Meng Zhen</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "Multi-Agent Reinforcement Learning for Collaborative Decision-Making in Smart Cities: A Comprehensive Review",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011534?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:07.571314+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 30 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Xiaoping Fu, Yueming Hu, Lu Wang, Chunpeng Ke, Fuming Xie</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "DESIGNING A RECYCLABLE HOUSEHOLD WASTE COLLECTION SYSTEM WITH BIN LOCATION AND VEHICLE ROUTING FOR AN URBAN CASE STUDY",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011479?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:07.571293+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 30 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Benjamín Ledezma-Pizarro, Pablo A. Miranda-González, Carola Blazquez, Luz Flórez-Calderón</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "From thermal comfort to perceived walking distance: A behavioral analysis of pedestrian route choice",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011522?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:07.571252+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 31 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Junwei Lin, Xiaomin Wang, Xiling Lu, Qilong Tian, Yongxin Xie, Jianlin Liu, Jianlei Niu</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Process-informed identification of robust critical soil moisture thresholds from satellite drydown dynamics",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726006243?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:06.984441+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Linguang Miao, Zushuai Wei, Linyi Li, Wen Zhang, Tianjie Zhao, Hui Wang, Xi Wang, Zhe Wang, Jie Luo, Lingkui Meng</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "A review of archaeological structure detection using remote sensing data in landscape archaeology",
+    "link": "https://www.sciencedirect.com/science/article/pii/S003442572600622X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:06.984384+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Fen Chen, Tim Van de Voorde</p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Aqueous flow batteries with an organo-ferrocyanide positive electrolyte",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2620618124?af=R",
+    "published": "2026-12-31T08:00:00Z",
+    "collected_at": "2027-01-01T09:50:06.878438+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "energy",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceAqueous organic flow batteries decouple energy and power, offering inherently safe, sustainable, and scalable grid storage. However, the positive electrolyte remains a bottleneck, as no single material has yet achieved high solubility, high ..."
+  },
+  {
+    "score": 4.0,
+    "title": "Lhcf9 expands the PSII antenna and attenuates NPQ to optimize light utilization under light-limiting conditions in Chaetoceros gracilis",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2604484124?af=R",
+    "published": "2026-12-31T08:00:00Z",
+    "collected_at": "2027-01-01T09:50:06.878351+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "growth",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificancePhotosynthetic microalgae must balance light-driven electron transport with carbon fixation to maximize growth under fluctuating light and CO2conditions. While nonphotochemical quenching (NPQ) protects photosystems from excess light, ..."
+  },
+  {
+    "score": 3.0,
+    "title": "Atmospheric response to soil water stress causes biases in the Penman–Monteith equation and global aridity trends",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2535858124?af=R",
+    "published": "2026-12-31T08:00:00Z",
+    "collected_at": "2027-01-01T09:50:06.878263+00:00",
+    "feed_title": "Proceedings of the National Academy of Sciences: Research Article",
+    "rss_url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=type&tagCode=research-article",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificancePotential evaporation is essential for assessing water resources and climate change impacts, but the Penman–Monteith equation is known to overestimate it under water-stressed conditions. We show that this bias stems from an inflated vapor ..."
+  },
+  {
+    "score": 6.0,
+    "title": "Do you see me? Valuing the public goods and services provided by landscape aesthetics",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005673?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:04.119999+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Vitor Bertoluci, Lígia Costa Pinto, Maria Loureiro</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "The influence of organized crime on urban sprawl and land cover change in Rio de Janeiro",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005776?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:04.119974+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Paulo Vitor dos S. Lima, Joilson de A. Cabral, Marcellus M. Caldas</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "From active to abandoned cropland: Land use transition and siting suitability analysis for cropland-based photovoltaic deployment in China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005855?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:04.119942+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Zilong Xia, Penghui Jiang, Ruishan Chen, Encai Bao, Abhishek Banerjee, Lilin Zheng, Wei Zhang, Bo Xiong</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Monetary Housing Subsidies and Residential Mobility: A Spatial Equilibrium Analysis of Urban China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003693?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:03.890741+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Habitat International, Volume 180</p><p>Author(s): Yibin Li, Yiqian Wang</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Navigating Disabling Urban Environments: Emotional Stress, Corrective Strategies, and Inclusive Planning for People with Visual Impairment",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003590?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:03.890710+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Habitat International, Volume 181</p><p>Author(s): Yipeng Li, Yiling Deng</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "From Skin (LST) to 320 cm Depth: Seamless Near‐Real‐Time Intelligent Thermal Sensing of China's Land Surface and Subsurface Using Satellite and Dense In Situ Data",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009692?af=R",
+    "published": "Thu, 31 Dec 2026 01:14:20 -0800",
+    "collected_at": "2027-01-01T09:50:03.528531+00:00",
+    "feed_title": "Wiley: Earth's Future: Table of Contents",
+    "rss_url": "https://onlinelibrary.wiley.com/action/showFeed?jc=23284277&type=etoc&feed=rss&_gl=1*yomv0*_gcl_au*MTE2ODAzMzQ1NS4xNzMzMzA1NzkwLjU0NjQ1Njk3MS4xNzMzMzA2ODQyLjE3MzMzMDY4NDI",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "lst",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "Earth's Future, Volume 15, Issue 1, January 2027."
+  },
+  {
+    "score": 4.0,
+    "title": "A Widespread Decline in Western US Forest Carbon Storage Under +2°C of Warming and Disturbance Interactions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009690?af=R",
+    "published": "Thu, 31 Dec 2026 01:35:26 -0800",
+    "collected_at": "2027-01-01T09:50:03.528504+00:00",
+    "feed_title": "Wiley: Earth's Future: Table of Contents",
+    "rss_url": "https://onlinelibrary.wiley.com/action/showFeed?jc=23284277&type=etoc&feed=rss&_gl=1*yomv0*_gcl_au*MTE2ODAzMzQ1NS4xNzMzMzA1NzkwLjU0NjQ1Njk3MS4xNzMzMzA2ODQyLjE3MzMzMDY4NDI",
+    "matched_keywords": [
+      {
+        "keyword": "warming",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "Earth's Future, Volume 15, Issue 1, January 2027."
+  },
+  {
+    "score": 6.0,
+    "title": "Ongoing Geomorphic Change on an Extreme Anthropogenic Landscape",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008728?af=R",
+    "published": "Thu, 31 Dec 2026 03:32:08 -0800",
+    "collected_at": "2027-01-01T09:50:03.528474+00:00",
+    "feed_title": "Wiley: Earth's Future: Table of Contents",
+    "rss_url": "https://onlinelibrary.wiley.com/action/showFeed?jc=23284277&type=etoc&feed=rss&_gl=1*yomv0*_gcl_au*MTE2ODAzMzQ1NS4xNzMzMzA1NzkwLjU0NjQ1Njk3MS4xNzMzMzA2ODQyLjE3MzMzMDY4NDI",
+    "matched_keywords": [
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      },
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "Earth's Future, Volume 15, Issue 1, January 2027."
+  },
+  {
+    "score": 12.0,
+    "title": "The impact of compact development of block space on enterprise innovation: An empirical study based on spatial continuity, accessibility, and placeness",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012278?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.676523+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "development",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      },
+      {
+        "keyword": "accessibility",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Yuping Shang, Liwen Wan, Long Zheng, Delin Zhuang</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "Revealing urban vitality in China's resource-based cities: Spatiotemporal dynamics and growth trajectories",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012564?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.676503+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "growth",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      },
+      {
+        "keyword": "spatiotemporal",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Jinghu Pan, Xianglin Gong, Mingyi Li</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Machine learning methods for assessing quality of life of ageing societies in participatory research in architecture and urban planning",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012540?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.676485+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "machine",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Agnieszka Ptak-Wojciechowska, Jerzy Stefanowski, Agata Gawlak</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "There is a human face behind the numbers: Food insecurity in Cape Town's low-income communities through a data feminist lens",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012321?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.676464+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Nicole Paganini, Alexander Mewes, Nomonde Buthelezi, Sanelisiwe Nyaba, Gareth Haysom, Thembeka Sikobi, Jes Weigelt</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Beyond proximity: A walkability framework for X-minute neighborhoods considering the hot climatic conditions of Saudi Arabia",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012722?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.676427+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Ahmed Abdelqader, Omar S. Asfour, Muhammad Aamir Basheer, Omar E. Al-Mahdy</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Modifying the Berkeley local thermal sensation and comfort models for localized radiant heating",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015799?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.537438+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Seyed Mohammad Hooshmand, Isabel Mino-Rodriguez, Hui Zhang, Andreas Wagner</p>"
+  },
+  {
+    "score": 10.0,
+    "title": "A condition-adaptive model of regional sweat distribution for indoor thermal comfort prediction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015726?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.537417+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "distribution",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Hui Zhang, Xianfu Wan, Charlie Huizenga</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Exploring climate-adaptive urban futures: a generative AI–assisted framework for evaluating and optimizing local climate zone patterns",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015660?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.537394+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Jingyuan Ni, Fang Xu</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Outdoor thermal discomfort on university campuses: Formation mechanisms, mismatches, and opportunities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015763?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.537366+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Qiyun Zhang, Qinfeng Zhao, Chenyu Ma, Haowei Xing, Yi Yang, Weijun Gao</p>"
+  },
+  {
+    "score": 17.0,
+    "title": "Predictive performance of the UTCI model for thermal sensation and clothing insulation of urban park users in a Central European city",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015775?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.537329+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "park",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "thermal",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Katarzyna Lindner-Cendrowska, Peter Bröde, Kaja Czarnecka, Magdalena Kuchcik, Magdalena Młynarczyk, Aleksandra Kopyt, Sandra Słowińska</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Linguistic landscapes of everyday neighborhood commercial streets and safety satisfaction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826004029?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-01T09:50:01.416319+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "park",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Applied Geography, Volume 199</p><p>Author(s): Jiyoung Kim, Yewon Jeong, Hyojung Lee, Yunmi Park</p>"
+  },
+  {
     "score": 3.0,
     "title": "Growing but moderate impacts of biogenic volatile organic compounds to ozone pollution in greening Guangdong-Hong Kong-Macao Greater Bay Area over the last decade",
     "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005832?dgcid=rss_sd_all",
