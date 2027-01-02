@@ -1,5 +1,957 @@
 [
   {
+    "score": 6.0,
+    "title": "Using semi-supervised transfer learning to track urban tree canopy change over time",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1618866726005790?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:13:01.771127+00:00",
+    "feed_title": "ScienceDirect Publication: Urban Forestry & Urban Greening",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/16188667",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 31 December 2026</p><p><b>Source:</b> Urban Forestry & Urban Greening</p><p>Author(s): Jooyoung Yoo, Yi Qi, Beau MacDonald, John P. Wilson</p>"
+  },
+  {
+    "score": 6.0,
+    "title": "Imag(in)ing urban futures: A conversation in six fragments",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261513892?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-30T09:05:27Z",
+    "collected_at": "2027-01-02T09:13:01.644561+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />This essay proposes a research agenda for understanding how representations of urban futures are shaped by and constitutive of actions designed to make the future. Arguing that imag(in)ing the city is always partial and contested, we offer six interlinked ..."
+  },
+  {
+    "score": 3.0,
+    "title": "‘They come for the food and stay for the revolution’: People’s kitchens as infrastructures of social reproduction in German urban social movements",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261518129?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-30T09:01:45Z",
+    "collected_at": "2027-01-02T09:13:01.644539+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />People’s kitchens are activist initiatives that provide meals for activists through collective cooking. Moving beyond a focus on the nutritional support provided to protest movements, this article shifts the analytical lens to the kitchen itself, ..."
+  },
+  {
+    "score": 14.0,
+    "title": "The Amazonian indigenous city against settler colonialism: Four scenes for cities back",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261517174?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-30T08:59:34Z",
+    "collected_at": "2027-01-02T09:13:01.644508+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "urbanization",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "spaces",
+        "score": 2.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />This article aligns with studies on settler colonialism and urbanization, situating these themes within the urban environments of the Amazon. In this context, the indigenous contestation of urban spaces becomes crucial, where the whitening discipline of ..."
+  },
+  {
+    "score": 7.0,
+    "title": "Translating the age-friendly cities agenda: Mapping service provision, inequality and urban ageing in Istanbul",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261514356?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-30T08:57:37Z",
+    "collected_at": "2027-01-02T09:13:01.644484+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "inequality",
+        "score": 1.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />This study examines the implementation of the global Age-Friendly Cities agenda at the local level through municipal services in Istanbul. Employing a mixed-methods approach, the research analyses strategic plans, compiles a service inventory of 209 ..."
+  },
+  {
+    "score": 6.0,
+    "title": "Catalogue urbanism: LEGO and the post-political city in miniature",
+    "link": "https://journals.sagepub.com/doi/abs/10.1177/00420980261513585?ai=2b4&mi=ehikzz&af=R",
+    "published": "2026-12-30T08:55:02Z",
+    "collected_at": "2027-01-02T09:13:01.644442+00:00",
+    "feed_title": "SAGE Publications Ltd: Urban Studies: Table of Contents",
+    "rss_url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=usja&type=etoc&feed=rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      }
+    ],
+    "summary": "Urban Studies, Ahead of Print. <br />Urban research has largely examined depoliticisation through governance. This article extends that enquiry to the selection of urban life performed by a commercial catalogue. Drawing on LEGO’s urban product lines from 1954 to 2026, the article develops ..."
+  },
+  {
+    "score": 16.0,
+    "title": "Beyond Cooling Benefits: Hidden Air-Quality Trade-offs of Urban Green Spaces Revealed by High-Isoprene Events",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011558?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:13:01.413505+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "cooling",
+        "score": 3.0
+      },
+      {
+        "keyword": "green",
+        "score": 3.0
+      },
+      {
+        "keyword": "spaces",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 31 December 2026</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Haiqing Yang, Lulu Cai, Jie Li, Yingjia Shen, Shoujia Sun, Chenggong Liu, Liangjin Yao, Ning Zheng, Lingtong Du, Xilu Ni, Yang Hu, DanBo Pang, Guangyao Shi</p>"
+  },
+  {
+    "score": 11.0,
+    "title": "Complementing demographics missed: Nighttime light data enrich evaluation for human–land relationship dynamics",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011595?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:13:01.413473+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      },
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "dynamics",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 1 January 2027</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Hanghua Chen, Zuoqi Chen, Congxiao Wang, Rui Lei, Yating Qiu, Lingxiao Cheng, Bailang Yu</p>"
+  },
+  {
+    "score": 22.0,
+    "title": "How are different dimensions of urbanization associated with surface urban heat island intensity? Evidence from major Chinese cities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011601?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:13:01.413433+00:00",
+    "feed_title": "ScienceDirect Publication: Sustainable Cities and Society",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/22106707",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "urbanization",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "intensity",
+        "score": 2.0
+      },
+      {
+        "keyword": "sustainable",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: Available online 1 January 2027</p><p><b>Source:</b> Sustainable Cities and Society</p><p>Author(s): Yu Bai, Liyin Shen, Zeyu Cao, Yiheng Wang, Haijun Bao, Xiangrui Xu, Yang Guo, Rui Liu</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Erratum for the Research Article “Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects”",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo9603?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063464+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Self-purification amplification of Earth’s surface water through ordered upcycling of biological resources",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei3591?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063306+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "surface",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 4.0,
+    "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063196+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "extreme",
+        "score": 3.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "An unrecognized host response to microbial exposure resets circadian timing",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek1492?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063176+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei5806?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063076+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "expansion",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Staged diffusion in urban mobility and its quantum walk characterization",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9104?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.063042+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Landscape evolution equations inferred from repeat topography measurements",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4482?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.062984+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "Origin and gene regulatory landscape of developing zebrafish meninges",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2255?af=R",
+    "published": "2027-01-01T08:00:00Z",
+    "collected_at": "2027-01-02T09:13:01.062898+00:00",
+    "feed_title": "AAAS: Science Advances: Table of Contents",
+    "rss_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+    "matched_keywords": [
+      {
+        "keyword": "landscape",
+        "score": 3.0
+      }
+    ],
+    "summary": "Science Advances, Volume 13, Issue 1, January 2027. <br />"
+  },
+  {
+    "score": 3.0,
+    "title": "LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0034425726006140?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:13:00.935548+00:00",
+    "feed_title": "ScienceDirect Publication: Remote Sensing of Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/00344257",
+    "matched_keywords": [
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "large",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: 1 March 2027</p><p><b>Source:</b> Remote Sensing of Environment, Volume 350</p><p>Author(s): Keyu Lu, Xin Zhao, Manchun Li</p>"
+  },
+  {
+    "score": 4.0,
+    "title": "Health and economic impacts of Health Japan 21 Third Term cardiovascular risk targets through 2040",
+    "link": "https://www.nature.com/articles/s41467-026-80779-z",
+    "published": "2026-12-28",
+    "collected_at": "2027-01-02T09:12:59.474811+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "health",
+        "score": 2.0
+      },
+      {
+        "keyword": "risk",
+        "score": 1.0
+      },
+      {
+        "keyword": "economic",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 28 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80779-z\">doi:10.1038/s41467-026-80779-z</a></p>This study projects that achieving Japan’s national cardiovascular health targets would prevent hundreds of thousands of heart disease and stroke cases and deaths by 2040 while offsetting healthcare and societal costs."
+  },
+  {
+    "score": 3.0,
+    "title": "Reconfigurable valley-locked waveguide modes in mass-modulated Dirac superlattices",
+    "link": "https://www.nature.com/articles/s41467-026-80646-x",
+    "published": "2026-12-29",
+    "collected_at": "2027-01-02T09:12:59.474739+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 29 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80646-x\">doi:10.1038/s41467-026-80646-x</a></p>Valley-locked modes offer robust wave transport but are usually confined to fixed interfaces. Here, the authors show that in-plane Dirac-mass modulation reconfigures acoustic modes between opposite boundaries and extended bulk-like states, enabling spatial transfer and routing."
+  },
+  {
+    "score": 3.0,
+    "title": "Circadian clocks time targets of disease in human brain organoids",
+    "link": "https://www.nature.com/articles/s41467-026-79793-y",
+    "published": "2026-12-29",
+    "collected_at": "2027-01-02T09:12:59.474715+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "human",
+        "score": 2.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 29 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79793-y\">doi:10.1038/s41467-026-79793-y</a></p>The authors show that human brain cells and tissues contain autonomous circadian clocks, with daily rhythms in functional activity and many disease-linked molecules, providing a platform to study how biological time shapes brain function and disease."
+  },
+  {
+    "score": 3.0,
+    "title": "Observing stratospheric residence time from opposing transport timescales",
+    "link": "https://www.nature.com/articles/s41467-026-80162-y",
+    "published": "2026-12-30",
+    "collected_at": "2027-01-02T09:12:59.474682+00:00",
+    "feed_title": "Nature Communications",
+    "rss_url": "http://feeds.nature.com/ncomms/rss/current",
+    "matched_keywords": [
+      {
+        "keyword": "air",
+        "score": 2.0
+      },
+      {
+        "keyword": "time",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Nature Communications, Published online: 30 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80162-y\">doi:10.1038/s41467-026-80162-y</a></p>The time air has spent in the stratosphere is linked to the time it has left before exiting. This enables satellite-based estimates of residence times that could inform assessments of solar radiation management, volcanic eruptions, civil high-speed aircraft, rocket and satellite re-entry emission."
+  },
+  {
+    "score": 5.0,
+    "title": "Ambition disparity reveals unlocked blue carbon potential in the Paris Agreement",
+    "link": "https://www.nature.com/articles/s41558-026-02820-9",
+    "published": "2026-12-29",
+    "collected_at": "2027-01-02T09:12:59.403075+00:00",
+    "feed_title": "Nature Climate Change",
+    "rss_url": "https://www.nature.com/nclimate.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Climate Change, Published online: 29 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02820-9\">doi:10.1038/s41558-026-02820-9</a></p>Blue carbon ecosystems are essential for mitigation, yet they are substantially underused in national climate accounting. Researchers find this is driven by technical, financial and accounting constraints, while current pledges cover less than 14% of the estimated global full potential."
+  },
+  {
+    "score": 11.0,
+    "title": "Distinct types of urban area require separate sets of climate solutions",
+    "link": "https://www.nature.com/articles/s41558-026-02803-w",
+    "published": "2026-12-29",
+    "collected_at": "2027-01-02T09:12:59.403047+00:00",
+    "feed_title": "Nature Climate Change",
+    "rss_url": "https://www.nature.com/nclimate.rss",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "city",
+        "score": 3.0
+      },
+      {
+        "keyword": "learning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Climate Change, Published online: 29 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02803-w\">doi:10.1038/s41558-026-02803-w</a></p>An empirical framework for evidence-based learning links a typology that groups more than 11,000 urban areas globally with more than 100,000 scientific case studies. The results indicate that distinct climate actions (from mitigation to adaptation) are suitable for different types of city, with opportunities for under-researched urban areas to find examples from similar areas."
+  },
+  {
+    "score": 5.0,
+    "title": "High potential for bold actions for blue carbon under the Paris Agreement",
+    "link": "https://www.nature.com/articles/s41558-026-02823-6",
+    "published": "2026-12-29",
+    "collected_at": "2027-01-02T09:12:59.403004+00:00",
+    "feed_title": "Nature Climate Change",
+    "rss_url": "https://www.nature.com/nclimate.rss",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Nature Climate Change, Published online: 29 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02823-6\">doi:10.1038/s41558-026-02823-6</a></p>Nationally determined contributions capture only 9–14% of the global mitigation potential of mangroves, seagrass, tidal marshes and tidal flats. Countries can raise their ambition by advancing mapping and monitoring, integrating these ecosystems within policy frameworks and including quantified targets in successive pledges."
+  },
+  {
+    "score": 3.0,
+    "title": "A theory of biodiversity conservation in agriculture: The experts’ narrative",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726006009?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145894+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Petyo Bonev</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Forest cover change and household wood use in the Kalasha Valleys of Pakistan: Implications for forest governance and rural land-use policy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005983?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145877+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "rural",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Alam Zeb</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Whose land, whose plan? Property rights, planning power and the legal politics of informal settlement regularization in peri-urban Tanzania",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005831?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145860+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "planning",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Mussa S. Muhoja</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Psychological factors and social discourse about saltwater impacts predict coastal farm and forest landowners’ strategies to address sea-level rise",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005764?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145839+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Justin M. Beall, Ashley A. Dayer, Atticus W. Murphy, Elizabeth A. Hunter</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Effects of gully land consolidation on grain production and vegetation greenness: Evidence from the Chinese Loess Plateau",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005752?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145810+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "vegetation",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Xue Hua, Heng Wang, Yang Zhou</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Expanding land readjustment to integrate public space plan for the Surat Outer Ring Road corridor, India",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264837726005806?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:58.145779+00:00",
+    "feed_title": "ScienceDirect Publication: Land Use Policy",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02648377",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "space",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Land Use Policy, Volume 175</p><p>Author(s): Jay Mittal</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Bio-Cultural Heritage and B&B Islands: Spatial Agglomeration and Heritage-Related Price Associations",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0197397526003619?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.881507+00:00",
+    "feed_title": "ScienceDirect Publication: Habitat International",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01973975",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Habitat International, Volume 181</p><p>Author(s): Hu Yu, Chaofan Zheng</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Climate‐Driven Megapluvials Yield Persistent Terrestrial Water Storage Gains and Reshape Water Security in East Africa, 2019–2025",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009798?af=R",
+    "published": "Fri, 01 Jan 2027 23:46:29 -0800",
+    "collected_at": "2027-01-02T09:12:57.701745+00:00",
+    "feed_title": "Wiley: Earth's Future: Table of Contents",
+    "rss_url": "https://onlinelibrary.wiley.com/action/showFeed?jc=23284277&type=etoc&feed=rss&_gl=1*yomv0*_gcl_au*MTE2ODAzMzQ1NS4xNzMzMzA1NzkwLjU0NjQ1Njk3MS4xNzMzMzA2ODQyLjE3MzMzMDY4NDI",
+    "matched_keywords": [
+      {
+        "keyword": "climate",
+        "score": 3.0
+      }
+    ],
+    "summary": "Earth's Future, Volume 15, Issue 1, January 2027."
+  },
+  {
+    "score": 5.0,
+    "title": "Sketch Map Tool: An open-source AI-assisted paper-to-GIS workflow for participatory mapping",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0198971526001869?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.584834+00:00",
+    "feed_title": "ScienceDirect Publication: Computers, Environment and Urban Systems",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01989715",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: April 2027</p><p><b>Source:</b> Computers, Environment and Urban Systems, Volume 133</p><p>Author(s): Yulia Grinblat, Anne Schauss, Clemens Langer, Steffen Knoblauch, Alexander Zipf</p>"
+  },
+  {
+    "score": 8.0,
+    "title": "Extending the Managed Land Proxy to corporate and product-level greenhouse gas accounting has far-reaching consequences",
+    "link": "https://www.nature.com/articles/s43247-026-04333-x",
+    "published": "2026-12-28",
+    "collected_at": "2027-01-02T09:12:57.466296+00:00",
+    "feed_title": "Communications Earth & Environment",
+    "rss_url": "https://www.nature.com/commsenv.rss",
+    "matched_keywords": [
+      {
+        "keyword": "land",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "carbon",
+        "score": 2.0
+      },
+      {
+        "keyword": "emissions",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Communications Earth &amp; Environment, Published online: 28 December 2026; <a href=\"https://www.nature.com/articles/s43247-026-04333-x\">doi:10.1038/s43247-026-04333-x</a></p>Applying the Managed Land Proxy to corporate accounting double-counts passive forest carbon uptake, making emissions-intensive products appear carbon negative, and activity-based accounting more accurately attributes emissions and removals to forest management and wood-product activities, according to a synthesis of literature on accounting approaches."
+  },
+  {
+    "score": 9.0,
+    "title": "Fine–scale residential population estimation using building characteristics",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012898?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.419330+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "population",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Ruishi Li, Zhu Mei, Lei Liu, Zengwei Yuan</p>"
+  },
+  {
+    "score": 3.0,
+    "title": "Predictive transportability from hypothetical public transport intention to field-reported acceptance: evidence from Assiut and Alexandria, Egypt",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012977?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.419309+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Mahmoud Owais, Ahmed Salah, Haidy M. Shehata</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "When mobility amplifies rather than averages: Phase-coupled PM<sub>2.5</sub> exposure inequality in the neighborhood effect averaging problem",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0264275126012643?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.419278+00:00",
+    "feed_title": "ScienceDirect Publication: Cities",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/02642751",
+    "matched_keywords": [
+      {
+        "keyword": "cities",
+        "score": 3.0
+      },
+      {
+        "keyword": "exposure",
+        "score": 3.0
+      },
+      {
+        "keyword": "inequality",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: March 2027</p><p><b>Source:</b> Cities, Volume 182</p><p>Author(s): Yuhan Cui, Mei-Po Kwan</p>"
+  },
+  {
+    "score": 13.0,
+    "title": "Local outdoor microenvironment induced by an air source heat pump array: Interaction between cold and wet island effects",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015738?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.340756+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Xuefeng Gao, Shimin Liang, Wenzhe Wei, Yang Tan, Gang Wang, Songtao Hu, Mingxing Jia, Zhiwen Luo</p>"
+  },
+  {
+    "score": 22.0,
+    "title": "Uncovering spatial patterns of seasonal surface urban heat island characteristics associated with 3D building morphology",
+    "link": "https://www.sciencedirect.com/science/article/pii/S036013232601574X?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.340734+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "urban",
+        "score": 3.0
+      },
+      {
+        "keyword": "heat",
+        "score": 3.0
+      },
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "surface",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "morphology",
+        "score": 2.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Yan Lu, Jiufeng Li, Wenfeng Zhan</p>"
+  },
+  {
+    "score": 7.0,
+    "title": "Particle transport characteristics and air curtain control performance in a naturally ventilated semi-exposed site museum",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015684?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.340713+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "air",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Jing Xiong, Ziyun Cui, Changqing Yang, Ying Zhang, Dingmeng Wu, Qiang Luo, Weisha Du, Ming Tang, Angui Li</p>"
+  },
+  {
+    "score": 9.0,
+    "title": "Rolling-horizon scheduling with demand-side management for reliable operation of PV-based off-grid residential buildings: A case study of Réunion island",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0360132326015829?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.340672+00:00",
+    "feed_title": "ScienceDirect Publication: Building and Environment",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/03601323",
+    "matched_keywords": [
+      {
+        "keyword": "building",
+        "score": 3.0
+      },
+      {
+        "keyword": "island",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      },
+      {
+        "keyword": "buildings",
+        "score": 1.0
+      }
+    ],
+    "summary": "<p>Publication date: 15 February 2027</p><p><b>Source:</b> Building and Environment, Volume 310, Part A</p><p>Author(s): Abdulrahman H. Ba-Alawi, Abdo Abdullah Ahmed Gassar</p>"
+  },
+  {
+    "score": 5.0,
+    "title": "Reexamining the association between streetscape environment and crime based on street view imagery and spatial quantile regression: how crime rate and crime type matter",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0143622826004066?dgcid=rss_sd_all",
+    "published": "",
+    "collected_at": "2027-01-02T09:12:57.265073+00:00",
+    "feed_title": "ScienceDirect Publication: Applied Geography",
+    "rss_url": "https://rss.sciencedirect.com/publication/science/01436228",
+    "matched_keywords": [
+      {
+        "keyword": "spatial",
+        "score": 3.0
+      },
+      {
+        "keyword": "environment",
+        "score": 2.0
+      }
+    ],
+    "summary": "<p>Publication date: February 2027</p><p><b>Source:</b> Applied Geography, Volume 199</p><p>Author(s): Fubin Luo, Yunzheng Zhang, Zimeng Kong</p>"
+  },
+  {
     "score": 11.0,
     "title": "Outdoor warming masks unequal indoor heat burdens in naturally ventilated buildings",
     "link": "https://www.sciencedirect.com/science/article/pii/S2210670726011546?dgcid=rss_sd_all",
